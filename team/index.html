@@ -1,481 +1,244 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Our Team | TD Media</title>
-    <!-- Tailwind via CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;800&display=swap" rel="stylesheet" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TD Media — Team</title>
+<link rel="icon" href="../assets/ddf30c7ab5f7bdc74a23f3a05e4e49ed.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000000}
+a{color:#FFFFFF;text-decoration:none}a:hover{color:#00E5FF}
+button{font:inherit;cursor:pointer}
+.glass{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.13);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%)}
+.lift{transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .4s}.lift:hover{transform:translateY(-6px);border-color:rgba(0,229,255,0.6)}
+.btn{transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-2px);box-shadow:0 14px 44px rgba(0,51,255,0.55)}
+.tc{position:absolute;width:176px;height:216px;border-radius:26px;box-sizing:border-box;padding:20px;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;box-shadow:0 24px 60px rgba(0,0,0,0.5)}
+.tc:hover{transform:rotate(0deg) translateY(-14px) scale(1.08)!important;z-index:20;box-shadow:0 30px 80px rgba(0,51,255,0.55)}
+.pc{flex:0 0 auto;width:200px;height:280px;margin:10px 6px;border-radius:26px;border:0;padding:0;overflow:hidden;color:#FFFFFF;font:inherit;transition:transform .55s cubic-bezier(.2,.8,.2,1),box-shadow .55s;box-shadow:0 22px 60px rgba(0,0,0,0.55)}
+.pc:hover{transform:translateY(-16px) rotate(0deg)!important;z-index:6}
+.q0{transform:rotate(-12deg) translateY(36px)}.q1{transform:rotate(-6deg) translateY(10px)}.q2{transform:rotate(0deg)}.q3{transform:rotate(6deg) translateY(10px)}.q4{transform:rotate(12deg) translateY(36px)}
+.pon{transform:translateY(-30px) scale(1.08)!important;z-index:7;box-shadow:0 30px 90px rgba(0,51,255,0.65),0 0 0 3px #00E5FF}
+@media (max-width: 760px){.pdeck{min-height:0!important;flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;scroll-snap-type:x mandatory;margin:30px -24px 0!important;padding:40px 40px 60px!important;scrollbar-width:none}.pdeck::-webkit-scrollbar{display:none}.pc{scroll-snap-align:center;margin:0 -6px}}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.mq{display:flex;width:max-content;animation:mq 38s linear infinite}.mq:hover{animation-play-state:paused}.mq2{display:flex;width:max-content;animation:mq 26s linear infinite reverse}
+.fan{flex:0 0 auto;width:200px;height:290px;margin:0 -14px;border-radius:26px;border:0;padding:0;overflow:hidden;text-align:left;color:#FFFFFF;transition:transform .55s cubic-bezier(.2,.8,.2,1),width .55s,height .55s,box-shadow .55s;box-shadow:0 20px 50px rgba(0,0,0,0.55)}
+.fan:hover{transform:translateY(-12px) rotate(0deg)!important}
+.f0{transform:rotate(-8deg) translateY(30px)}.f1{transform:rotate(-4deg) translateY(10px)}.f2{transform:rotate(3deg) translateY(10px)}.f3{transform:rotate(7deg) translateY(30px)}
+.fon{width:270px;height:370px;z-index:5;transform:none!important;box-shadow:0 30px 90px rgba(0,51,255,0.6)}
+.stage{position:relative;height:600px;perspective:1600px;overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}.stage:active{cursor:grabbing}.stage img{-webkit-user-drag:none;pointer-events:none}
+.tq{position:absolute;top:20px;left:50%;width:340px;margin-left:-170px;border-radius:28px;padding:18px;box-sizing:border-box;transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .8s;transform-style:preserve-3d}
+.c0{transform:translateX(0) scale(1);z-index:5}.cr1{transform:translateX(330px) rotateY(-30deg) scale(.84);z-index:4;opacity:.75}.cl1{transform:translateX(-330px) rotateY(30deg) scale(.84);z-index:4;opacity:.75}
+.ch{transform:translateX(0) scale(.5);opacity:0;z-index:1;pointer-events:none}.cr2{transform:translateX(590px) rotateY(-44deg) scale(.68);z-index:3;opacity:.35}.cl2{transform:translateX(-590px) rotateY(44deg) scale(.68);z-index:3;opacity:.35}
+.tl{transform:rotate(-3deg)}.tr{transform:rotate(3deg)}
+.mi{display:flex;align-items:center;gap:14px;padding:10px 12px;border-radius:16px;transition:background .2s}.mi:hover,.mi:active{background:rgba(255,255,255,.08)}.mpanel{-webkit-backdrop-filter:blur(24px) saturate(1.4);backdrop-filter:blur(24px) saturate(1.4);animation:mdrop .25s cubic-bezier(.2,.8,.2,1)}@keyframes mdrop{0%{opacity:0;transform:translateY(-8px)}100%{opacity:1;transform:none}}.ndd{position:relative;display:inline-flex;align-items:center}.ndd>a{display:inline-flex;align-items:center;gap:5px}.ndd>a svg{transition:transform .2s}.nddm{position:absolute;top:100%;left:50%;transform:translate(-50%,6px);margin-top:10px;min-width:240px;padding:8px;border-radius:18px;background:rgba(0,8,40,0.97)!important;box-shadow:0 24px 60px rgba(0,0,0,.55);display:flex;flex-direction:column;gap:2px;opacity:0;visibility:hidden;transition:opacity .18s,transform .18s,visibility .18s;z-index:60}.nddm::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}.ndd:hover .nddm,.ndd:focus-within .nddm{opacity:1;visibility:visible;transform:translate(-50%,0)}.ndd:hover>a svg{transform:rotate(180deg)}.nddm a{display:flex;flex-direction:column;padding:10px 12px;border-radius:12px;color:#FFFFFF}.nddm a:hover{background:rgba(255,255,255,0.08);color:#FFFFFF}.nddm b{font-family:Montserrat,sans-serif;font-size:15px;font-weight:600}.nddm small{margin-top:2px;font-size:12.5px;color:#8C93A6}.tdfaq .fqk{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#00E5FF}.tdfaq .fqh{margin:12px 0 0;font-family:Montserrat,sans-serif;font-size:clamp(36px,5vw,60px);line-height:1.02;letter-spacing:-.045em;color:#FFFFFF}.az{margin-top:32px;border-radius:28px;padding:clamp(22px,3vw,34px)}.azk{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#00E5FF}.azt{margin-top:6px;font-family:Montserrat,sans-serif;font-size:clamp(20px,2.2vw,26px);font-weight:700;color:#FFFFFF}.azsvg{display:block;width:100%;height:auto;margin-top:12px}.azbridge{stroke-dasharray:300;stroke-dashoffset:300;animation:azdraw 4.5s ease-in-out infinite}@keyframes azdraw{0%,22%{stroke-dashoffset:300;opacity:.2}55%,88%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}.azhole{transform-origin:450px 112px;animation:azhole 2.2s ease-in-out infinite}@keyframes azhole{50%{transform:scale(1.06);opacity:.75}}.azglow{transform-origin:810px 100px;animation:azglow 2.6s ease-in-out infinite}@keyframes azglow{50%{transform:scale(1.25);opacity:.6}}.azcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}.azcols b{display:block;font-family:Montserrat,sans-serif;font-size:16px;color:#FFFFFF}.azcols span{display:block;margin-top:4px;font-size:14px;line-height:1.45;color:#B9C0CF}.azcols div:nth-child(2){text-align:center}.azcols div:nth-child(3){text-align:right}@media (max-width:760px){.azcols{grid-template-columns:1fr}.azcols div:nth-child(n){text-align:left}}@media (prefers-reduced-motion:reduce){.azbridge,.azhole,.azglow{animation:none;stroke-dashoffset:0}}.fql{margin-top:16px;display:flex;flex-direction:column;gap:12px}.fq{border-radius:22px;overflow:hidden}.fq summary{list-style:none;cursor:pointer;min-height:68px;padding:18px 24px;display:flex;align-items:center;gap:18px;color:#FFFFFF}.fq summary::-webkit-details-marker{display:none}.fqq{flex:1;font-family:Montserrat,sans-serif;font-size:19px;font-weight:600}.fqi{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.22);transition:transform .2s,background .2s}.fq[open] .fqi{transform:rotate(45deg);background:#0033FF;border-color:#0033FF}.fqa{margin:0;padding:0 24px 22px;color:#B9C0CF;font-size:16px;line-height:1.6}.ckb{position:fixed;left:20px;bottom:20px;z-index:200;max-width:420px;padding:20px 22px;border-radius:22px;background:rgba(0,8,40,.94)!important;box-shadow:0 24px 70px rgba(0,0,0,.6)}.ckt{font-family:Montserrat,sans-serif;font-size:17px;font-weight:700;color:#FFFFFF}.ckb p{margin:6px 0 0;font-size:13.5px;line-height:1.5;color:#B9C0CF}.ckb p a{color:#FFFFFF;text-decoration:underline}.ckbtns{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}.ckbtns button{flex:1;min-height:42px;padding:0 16px;border-radius:999px;font-family:Montserrat,sans-serif;font-size:14px;font-weight:700;cursor:pointer;border:1px solid rgba(255,255,255,.25);background:transparent;color:#FFFFFF}.ckbtns .ckok{background:#FFFFFF;color:#001B8C;border-color:#FFFFFF}@media (max-width:760px){.ckb{left:12px;right:12px;bottom:12px;max-width:none}}.ctph{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.ctph .tel{font-family:Montserrat,sans-serif;font-size:clamp(18px,2vw,22px);font-weight:700}.wab{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:linear-gradient(135deg,#0047FF,#001B8C);border:1px solid rgba(0,229,255,.45);color:#FFFFFF!important;font-weight:700;font-size:14.5px}.lgtabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.lgtabs a{padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);font-size:14px;font-weight:600;color:#B9C0CF}.lgtabs a.on{background:#FFFFFF;color:#001B8C;border-color:#FFFFFF}.legal{max-width:860px;margin:0 auto;padding:130px 0 0}.legal h1{margin:16px 0 0;font-family:Montserrat,sans-serif;font-size:clamp(40px,6vw,72px);line-height:1;letter-spacing:-.045em;font-weight:800}.legal .lgmeta{margin:14px 0 0;color:#9AA1B2;font-size:15px}.legal .lgbody{margin-top:36px;border-radius:28px;padding:clamp(22px,4vw,48px)}.legal h2{margin:34px 0 10px;font-family:Montserrat,sans-serif;font-size:22px;font-weight:700;letter-spacing:-.02em;color:#FFFFFF}.legal h2:first-child{margin-top:0}.legal h3{margin:22px 0 8px;font-family:Montserrat,sans-serif;font-size:17px;font-weight:700;color:#00E5FF}.legal p,.legal li{font-size:15.5px;line-height:1.7;color:#C9CEDA}.legal p{margin:8px 0}.legal ul{margin:8px 0;padding-left:22px}.legal li{margin:6px 0}.legal li b{color:#FFFFFF}.lgtbl{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}.lgwrap{overflow-x:auto}.lgtbl th,.lgtbl td{padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,.1);vertical-align:top;color:#C9CEDA}.lgtbl th{color:#FFFFFF;font-weight:700;background:rgba(255,255,255,.05)}.lgtbl td:first-child{font-family:ui-monospace,Menlo,monospace;color:#FFFFFF}.fdock{position:fixed;right:20px;bottom:20px;z-index:190;display:flex;align-items:center;gap:6px;padding:4px;border-radius:999px;background:rgba(0,8,40,0.82);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.18);box-shadow:0 14px 40px rgba(0,0,0,0.5)}.langsw{display:inline-flex;align-items:center;gap:2px}.langsw a{display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;padding:0 8px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.04em;color:#B9C0CF}.langsw a.on{background:#FFFFFF;color:#001B8C}.langsw a:hover{color:#00E5FF}.langsw a.on:hover{color:#001B8C}.fdsep{width:1px;height:24px;background:rgba(255,255,255,0.18)}.fdwa{position:relative;display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:#25D366;color:#FFFFFF!important;box-shadow:0 8px 24px rgba(37,211,102,0.45);transition:transform .2s}.fdwa:hover{transform:scale(1.07)}.fdwa svg{width:24px;height:24px}.fdwa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:fdping 2.4s ease-out infinite}@keyframes fdping{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.6);opacity:0}}@media (prefers-reduced-motion:reduce){.fdwa::before{animation:none}}@media (max-width:760px){.fdock{right:12px;bottom:12px}}.burger{display:none}.navlinks{display:flex}
+@media (max-width: 1180px){.navlinks{display:none}.burger{display:inline-flex}}
+@media (max-width: 760px){.navcta{display:none!important}.navl{gap:12px!important}.logo img{height:32px!important}}
+@media (max-width: 480px){.seg button{padding:0 10px!important;font-size:12px!important;min-height:36px!important}.navbar{padding:8px 8px 8px 14px!important}.navl{gap:8px!important}.logo img{height:28px!important}.burger{width:40px!important;height:40px!important}}
+@media (max-width: 370px){.logo img{height:22px!important}.navl{gap:6px!important}.seg button{padding:0 8px!important;font-size:11.5px!important}.navbar{padding:6px 6px 6px 12px!important}}
+@media (max-width: 900px){.arc{display:none}.fan{width:150px;height:220px}.fon{width:200px;height:290px}}
 
-    <style>
-        :root {
-            --accent-primary: #023aff;
-            --accent-primary-deep: #071c7a;
-            --accent-cyan: #22d3ee;
-            --bg: #030712;
-            --glass-bg: rgba(255, 255, 255, 0.04);
-            --glass-bg-strong: rgba(255, 255, 255, 0.06);
-            --glass-border: rgba(255, 255, 255, 0.12);
-            --btn-grad-start: #0a47ff;
-            --btn-grad-end: #0029a3;
-        }
-
-        html, body {
-            max-width: 100%;
-            overflow-x: hidden;
-            position: relative;
-            background-color: var(--bg);
-        }
-
-        body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            color: #f8fafc;
-            scroll-behavior: smooth;
-            width: 100%;
-        }
-
-        /* SPA Page Handling */
-        .page-view {
-            display: none;
-            opacity: 0;
-            transition: opacity 0.4s ease, transform 0.4s ease;
-            transform: translateY(10px);
-        }
-
-        .page-view.active {
-            display: block;
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Glass primitives */
-        .glass {
-            background: var(--glass-bg);
-            border: 1px solid var(--glass-border);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border-radius: 24px;
-        }
-
-        .glass-strong {
-            background: var(--glass-bg-strong);
-            border: 1px solid rgba(255, 255, 255, 0.16);
-            backdrop-filter: blur(18px);
-            -webkit-backdrop-filter: blur(18px);
-            border-radius: 24px;
-        }
-
-        .text-gradient {
-            background: linear-gradient(90deg, #ffffff 0%, #c7d2fe 18%, #8ab2ff 45%, #22d3ee 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .chip {
-            background: rgba(2, 58, 255, 0.12);
-            border: 1px solid rgba(2, 58, 255, 0.35);
-            box-shadow: 0 20px 80px -45px rgba(2, 58, 255, 0.55);
-        }
-
-        .btn-primary {
-            background: linear-gradient(135deg, var(--btn-grad-start), var(--btn-grad-end));
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            box-shadow: 0 10px 30px -10px rgba(2, 58, 255, 0.5), inset 0 1px 1px rgba(255, 255, 255, 0.3);
-            transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .btn-primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 15px 40px -10px rgba(2, 58, 255, 0.7), inset 0 1px 2px rgba(255, 255, 255, 0.4);
-            filter: brightness(1.1);
-        }
-
-        .btn-ghost {
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(255, 255, 255, 0.16);
-            transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
-        }
-
-        .btn-ghost:hover {
-            transform: translateY(-2px);
-            background: rgba(255, 255, 255, 0.08);
-            border-color: rgba(255, 255, 255, 0.3);
-        }
-
-        .hero-bg {
-            position: relative;
-            isolation: isolate;
-        }
-
-        @keyframes heroGlow {
-            0% { background-position: 50% 20%, 18% 18%, 88% 62%, 0% 0%; transform: scale(1); }
-            50% { background-position: 56% 24%, 24% 28%, 78% 54%, 0% 0%; transform: scale(1.02); }
-            100% { background-position: 48% 18%, 16% 26%, 90% 66%, 0% 0%; transform: scale(1); }
-        }
-
-        @keyframes gridDrift {
-            0% { background-position: 0 0, 0 0; }
-            100% { background-position: 84px 84px, 84px 84px; }
-        }
-
-        .hero-bg::before {
-            content: "";
-            position: absolute;
-            inset: -80px 0 -120px 0;
-            z-index: -2;
-            background:
-                radial-gradient(700px 380px at 50% 25%, rgba(2, 58, 255, 0.20), transparent 60%),
-                radial-gradient(520px 320px at 20% 20%, rgba(34, 211, 238, 0.11), transparent 55%),
-                radial-gradient(560px 380px at 85% 65%, rgba(2, 58, 255, 0.10), transparent 60%),
-                linear-gradient(to bottom, rgba(0,0,0,0.25), rgba(0,0,0,0.75));
-            background-repeat: no-repeat;
-            background-size: 140% 140%, 150% 150%, 150% 150%, 100% 100%;
-            filter: saturate(1.05);
-            animation: heroGlow 18s ease-in-out infinite;
-            pointer-events: none;
-        }
-
-        .hero-bg::after {
-            content: "";
-            position: absolute;
-            inset: 0;
-            z-index: -1;
-            opacity: 0.25;
-            background-image:
-                linear-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.22) 1px, transparent 1px);
-            background-size: 84px 84px;
-            mask-image: radial-gradient(700px 420px at 50% 30%, black 40%, transparent 70%);
-            animation: gridDrift 28s linear infinite;
-            pointer-events: none;
-        }
-
-        .team-image-container {
-            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
-            border: 1px solid rgba(255,255,255,0.08);
-            aspect-ratio: 3/3.5;
-            width: 100%;
-            border-radius: 20px;
-        }
-
-        ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: #030712; }
-        ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 10px; }
-
-        .review-card {
-            transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
-        }
-        .review-card:hover {
-            transform: translateY(-8px);
-            border-color: rgba(2, 58, 255, 0.4);
-        }
-
-        /* Social Icon Glass Style */
-        .social-glass {
-            width: 44px;
-            height: 44px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 12px;
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            color: rgba(255, 255, 255, 0.6);
-            transition: all 0.3s ease;
-        }
-        .social-glass:hover {
-            background: rgba(255, 255, 255, 0.08);
-            border-color: rgba(255, 255, 255, 0.2);
-            color: white;
-            transform: translateY(-3px);
-            box-shadow: 0 8px 16px -4px rgba(2, 58, 255, 0.3);
-        }
-
-        /* Client Logo Styling */
-        .client-logo-wrapper {
-            transition: all 0.3s ease-out;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 1.5rem;
-            min-height: 120px;
-        }
-        .client-logo-wrapper:hover {
-            transform: scale(1.05);
-        }
-        .client-logo-img {
-            max-height: 64px;
-            max-width: 95%;
-            width: auto;
-            filter: none;
-            display: block;
-        }
-
-        #mobile-menu {
-            transition: opacity 0.3s ease, visibility 0.3s;
-        }
-        #mobile-menu.hidden {
-            opacity: 0;
-            visibility: hidden;
-            pointer-events: none;
-        }
-        
-        .mobile-link {
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-            padding-bottom: 1.5rem;
-            width: 100%;
-            display: block;
-            font-size: 1.125rem;
-            font-weight: 500;
-            color: rgba(255, 255, 255, 0.85);
-            transition: color 0.2s ease;
-        }
-
-        /* Benefit Item Styling */
-        .benefit-item {
-            transition: all 0.3s ease;
-        }
-        .benefit-item:hover {
-            background: rgba(2, 58, 255, 0.06);
-            transform: translateX(4px);
-        }
-    </style>
+.fc{perspective:1400px;cursor:pointer}.fin{position:relative;width:100%;aspect-ratio:4/5.6;transition:transform .8s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.fc.flip .fin{transform:rotateY(180deg)}.moreb{display:inline-flex;align-items:center;gap:10px;margin-top:18px;min-height:46px;padding:0 20px;border-radius:999px;border:1px solid rgba(0,229,255,.35);background:rgba(0,51,255,.18);color:#FFFFFF;font-size:14px;font-weight:700;cursor:pointer}.moreb:hover{border-color:#00E5FF}.marr{display:inline-block;transition:transform .3s}.marron{transform:rotate(180deg)}.morep{animation:pop .4s cubic-bezier(.2,.8,.2,1)}.hw{position:relative;margin-top:40px;width:100%;aspect-ratio:1192/560}.hwsvg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.hwflow{stroke-dasharray:60 340;animation:hwfl 2.4s linear infinite}@keyframes hwfl{from{stroke-dashoffset:400}to{stroke-dashoffset:0}}.hwdot{filter:drop-shadow(0 0 6px #00E5FF)}.hwspin{transform-origin:50% 50%;transform-box:fill-box;animation:spin 40s linear infinite}.hwn{position:absolute;width:min(270px,24%);transform:translate(-50%,-50%);border-radius:24px;padding:22px 22px 20px;animation:hwglow 2.8s ease-in-out infinite}@keyframes hwglow{0%,100%{box-shadow:0 0 0 rgba(0,229,255,0);border-color:rgba(255,255,255,.14)}40%{box-shadow:0 0 34px rgba(0,229,255,.28),inset 0 0 0 1px rgba(0,229,255,.35)}}.hwnum{font-family:Montserrat,sans-serif;font-size:38px;font-weight:800;letter-spacing:-.03em;line-height:1;background:linear-gradient(100deg,#FFFFFF,#00E5FF);-webkit-background-clip:text;background-clip:text;color:transparent}.hwping{position:absolute;right:16px;top:16px;width:8px;height:8px;border-radius:50%;background:#00E5FF;box-shadow:0 0 0 0 rgba(0,229,255,.6);animation:hwp 2.8s ease-out infinite}@keyframes hwp{0%{box-shadow:0 0 0 0 rgba(0,229,255,.6)}70%,100%{box-shadow:0 0 0 12px rgba(0,229,255,0)}}.hwhub{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:150px;height:150px;display:flex;align-items:center;justify-content:center}.hwcore{position:relative;width:132px;height:132px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;box-shadow:0 0 60px rgba(0,71,255,.45),inset 0 0 0 1px rgba(0,229,255,.4)}.hwring{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(0,229,255,.5);animation:hwr 2.4s ease-out infinite}@keyframes hwr{from{transform:scale(.85);opacity:.9}to{transform:scale(1.9);opacity:0}}@media (max-width: 860px){.hw{aspect-ratio:auto;display:flex;flex-direction:column;gap:16px;padding-left:28px}.hwsvg{display:none}.hw::before{content:"";position:absolute;left:8px;top:10px;bottom:10px;width:2px;background:linear-gradient(180deg,rgba(0,229,255,.1),rgba(0,229,255,.5),rgba(0,229,255,.1))}.hw::after{content:"";position:absolute;left:4px;top:0;width:10px;height:10px;border-radius:50%;background:#00E5FF;box-shadow:0 0 14px #00E5FF;animation:hwm 4s ease-in-out infinite}@keyframes hwm{0%{top:0}100%{top:calc(100% - 10px)}}.hwhub{position:relative;left:auto;top:auto;transform:none;width:120px;height:120px;align-self:center;margin-bottom:6px}.hwcore{width:108px;height:108px}.hwn{position:relative;left:auto!important;top:auto!important;transform:none;width:auto}}@media (prefers-reduced-motion: reduce){.hw *,.hw::after{animation:none!important}}
+.ff,.fb{position:absolute;inset:0;border-radius:26px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.fb{transform:rotateY(180deg)}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (max-width: 760px){.tfloat{display:none!important}}
+.stgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:14px}.stg{position:relative;margin:0;border-radius:20px;overflow:hidden;aspect-ratio:4/5;border:1px solid rgba(255,255,255,.14);background:#0A1440;transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .3s}.stg:nth-child(odd){transform:translateY(10px)}.stg:hover{transform:translateY(-6px) scale(1.02);border-color:#00E5FF;z-index:2}.stg img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s}.stg:hover img{transform:scale(1.06)}.stg figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 12px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,8,40,.92));display:flex;flex-direction:column;gap:2px}.stg b{font-size:13px;font-weight:700;line-height:1.25}.stg span{font-size:11.5px;color:#9AA1B2}@media (max-width: 900px){.stgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:14px -20px 0;padding:6px 20px 16px;scrollbar-width:none}.stgrid::-webkit-scrollbar{display:none}.stg{flex:0 0 62%;scroll-snap-align:start}.stg:nth-child(odd){transform:none}}
+</style>
 </head>
 <body>
-<nav class="fixed top-5 left-1/2 z-50 w-[min(1100px,calc(100%-24px))] -translate-x-1/2">
-            <div class="glass-strong px-4 py-3 md:px-5">
-                <div class="flex items-center justify-between gap-3">
-                    <a href="/" class="flex items-center">
-                        <img src="/tmp5js368bu (1).webp" alt="TD Media Logo" class="h-6 md:h-8 w-auto">
-                    </a>
+<div id="app"></div>
+<template id="dc-template">
 
-                    <div class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
-                        <a href="/#services" class="hover:text-white transition-colors">Services</a>
-                        <a href="/#portfolio" class="hover:text-white transition-colors">Portfolio</a>
-                        <a href="/#reviews" class="hover:text-white transition-colors">Reviews</a>
-                        <a href="/team" class="hover:text-white transition-colors">Our Team</a>
-                    </div>
+<div style="position: relative; overflow: hidden; background: #000000; color: #FFFFFF; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.55">
+<div aria-hidden="true" style="position: absolute; top: -260px; left: 50%; margin-left: -600px; width: 1200px; height: 900px; border-radius: 50%; background: radial-gradient(ellipse, rgba(0,51,255,0.45), rgba(0,27,140,0.25) 40%, rgba(0,0,0,0) 70%)"></div>
+<div aria-hidden="true" style="position: absolute; top: 1700px; left: -280px; width: 860px; height: 860px; border-radius: 50%; background: radial-gradient(circle, rgba(0,27,140,0.55), rgba(0,0,0,0) 65%)"></div>
+<div aria-hidden="true" style="position: absolute; top: 3000px; right: -260px; width: 820px; height: 820px; border-radius: 50%; background: radial-gradient(circle, rgba(0,51,255,0.3), rgba(0,0,0,0) 65%)"></div>
 
-                    <div class="flex items-center gap-2">
-                        <a href="/#contact" class="hidden md:inline-flex rounded-full px-4 py-2 text-sm font-semibold text-white/85 btn-ghost">
-                            Contact
-                        </a>
-                        <a href="https://calendly.com/tudordumitru/discovery-call" target="_blank" class="rounded-full px-4 md:px-6 py-2 text-sm font-bold text-white btn-primary">
-                            Book a Call
-                        </a>
-                        <button id="menu-toggle" class="md:hidden glass p-2 ml-1 text-white">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </nav>
-<main id="view-team">
-            <section class="pt-32 pb-20 px-6">
-                <div class="max-w-7xl mx-auto">
-                    <!-- Team Header -->
-                    <div class="mb-14 text-center">
-                        <h1 class="text-5xl md:text-7xl font-extrabold mb-5">The Brains Behind <span class="text-gradient">TD Media</span></h1>
-                        <p class="text-lg text-slate-400 max-w-2xl mx-auto">Meet the specialized strike team of performance marketers and creative directors.</p>
-                    </div>
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 24px 24px 0">
+<div style="position: relative; z-index: 30">
+<nav class="glass navbar" style="position: relative; display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 14px 12px 24px; border-radius: 999px">
+<div class="navl" style="display: flex; align-items: center; gap: 22px; min-width: 0"><a class="logo" href="../" aria-label="TD Media Agency — home" style="display: flex; align-items: center; flex-shrink: 0"><img src="../assets/ddf30c7ab5f7bdc74a23f3a05e4e49ed.webp" alt="TD Media Agency" style="display: block; height: 38px; width: auto"></a><div class="seg" role="group" aria-label="Who we work with" style="display: flex; flex-shrink: 0; gap: 4px; padding: 4px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18)"><sc-if value="{{ isBiz }}" hint-placeholder-val="{{ false }}"><button aria-pressed="true" onClick="{{ showBiz }}" style="min-height: 44px; padding: 0 20px; border-radius: 999px; border: 0; background: #FFFFFF; color: #001B8C; box-shadow: 0 4px 16px rgba(255,255,255,0.18); font-family: Montserrat, sans-serif; font-weight: 700; font-size: 15px">Businesses</button></sc-if><sc-if value="{{ isClinics }}" hint-placeholder-val="{{ true }}"><button aria-pressed="false" onClick="{{ showBiz }}" style="min-height: 44px; padding: 0 20px; border-radius: 999px; border: 0; background: transparent; color: #FFFFFF; font-family: Montserrat, sans-serif; font-weight: 600; font-size: 15px">Businesses</button></sc-if><sc-if value="{{ isClinics }}" hint-placeholder-val="{{ true }}"><button aria-pressed="true" onClick="{{ showClinics }}" style="min-height: 44px; padding: 0 20px; border-radius: 999px; border: 0; background: #FFFFFF; color: #001B8C; box-shadow: 0 4px 16px rgba(255,255,255,0.18); font-family: Montserrat, sans-serif; font-weight: 700; font-size: 15px">Clinics</button></sc-if><sc-if value="{{ isBiz }}" hint-placeholder-val="{{ false }}"><button aria-pressed="false" onClick="{{ showClinics }}" style="min-height: 44px; padding: 0 20px; border-radius: 999px; border: 0; background: transparent; color: #FFFFFF; font-family: Montserrat, sans-serif; font-weight: 600; font-size: 15px">Clinics</button></sc-if></div></div>
+<div class="navlinks" style="gap: 28px; font-size: 15px; color: #D6DAE4">
+<span class="ndd"><a href="../case-studies/" aria-haspopup="true">Results <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a><span class="nddm glass"><a href="../case-studies/"><b>Case Studies (Ads)</b><small>Campaigns and real numbers</small></a><a href="../websites/"><b>Websites</b><small>Sites and funnels we built</small></a></span></span><a href="../clients/">Clients</a><a href="../services/">Services</a><a href="#team">Team</a><a href="../contact/">Contact</a>
+</div>
+<div style="display: flex; align-items: center; gap: 10px; flex-shrink: 0">
+<a class="btn navcta" href="../contact/" style="display: inline-flex; white-space: nowrap; align-items: center; gap: 10px; min-height: 44px; padding: 0 22px; border-radius: 999px; background: linear-gradient(135deg, #0047FF, #001B8C); color: #FFFFFF; border: 1px solid rgba(0,229,255,0.45); box-shadow: 0 10px 30px rgba(0,71,255,0.45); font-weight: 600; font-size: 15px">Book a FREE call
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<button class="burger glass" aria-label="Open menu" aria-expanded="{{ menuOpen }}" onClick="{{ toggleMenu }}" style="width: 46px; height: 46px; border-radius: 50%; color: #FFFFFF; align-items: center; justify-content: center"><sc-if value="{{ menuClosed }}" hint-placeholder-val="{{ true }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></sc-if><sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></sc-if></button>
+</div>
+</nav>
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+<div class="glass mpanel" style="position: absolute; left: 0; right: 0; top: 100%; margin-top: 10px; border-radius: 24px; padding: 10px; background: rgba(0,8,40,0.97); box-shadow: 0 30px 80px rgba(0,0,0,0.55); display: flex; flex-direction: column">
+<div style="padding: 8px 12px 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #6B7286">Menu</div>
+<a class="mi" onClick="{{ closeMenu }}" href="../case-studies/"><span style="flex: 1; min-width: 0"><span style="display: block; font-family: Montserrat, sans-serif; font-size: 16px; font-weight: 600; line-height: 1.2">Case Studies (Ads)</span><span style="display: block; margin-top: 2px; font-size: 12.5px; color: #8C93A6">Campaigns and real numbers</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B7286" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+<a class="mi" onClick="{{ closeMenu }}" href="../websites/"><span style="flex: 1; min-width: 0"><span style="display: block; font-family: Montserrat, sans-serif; font-size: 16px; font-weight: 600; line-height: 1.2">Websites</span><span style="display: block; margin-top: 2px; font-size: 12.5px; color: #8C93A6">Sites and funnels we built</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B7286" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+<a class="mi" onClick="{{ closeMenu }}" href="../clients/"><span style="flex: 1; min-width: 0"><span style="display: block; font-family: Montserrat, sans-serif; font-size: 16px; font-weight: 600; line-height: 1.2">Clients</span><span style="display: block; margin-top: 2px; font-size: 12.5px; color: #8C93A6"><sc-if value="{{ isClinics }}" hint-placeholder-val="{{ false }}">50+ clinics we help grow</sc-if><sc-if value="{{ isBiz }}" hint-placeholder-val="{{ true }}">100+ brands we help grow</sc-if></span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B7286" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+<a class="mi" onClick="{{ closeMenu }}" href="../services/"><span style="flex: 1; min-width: 0"><span style="display: block; font-family: Montserrat, sans-serif; font-size: 16px; font-weight: 600; line-height: 1.2">Services</span><span style="display: block; margin-top: 2px; font-size: 12.5px; color: #8C93A6">Ads, websites, CRM and content</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B7286" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+<a class="mi" onClick="{{ closeMenu }}" href="#team"><span style="flex: 1; min-width: 0"><span style="display: block; font-family: Montserrat, sans-serif; font-size: 16px; font-weight: 600; line-height: 1.2">Team</span><span style="display: block; margin-top: 2px; font-size: 12.5px; color: #8C93A6">The people behind your growth</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B7286" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+<a class="mi" onClick="{{ closeMenu }}" href="../contact/"><span style="flex: 1; min-width: 0"><span style="display: block; font-family: Montserrat, sans-serif; font-size: 16px; font-weight: 600; line-height: 1.2">Contact</span><span style="display: block; margin-top: 2px; font-size: 12.5px; color: #8C93A6">Book a free 30-minute call</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B7286" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+<a class="btn" onClick="{{ closeMenu }}" href="../contact/" style="margin: 10px 2px 2px; display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border-radius: 999px; background: linear-gradient(135deg, #0047FF, #001B8C); color: #FFFFFF; font-size: 15px; font-weight: 600">Book a FREE call <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</sc-if>
+</div>
 
-                    <!-- Team Members Grid -->
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
-                        <div class="glass overflow-hidden flex flex-col group hover:border-blue-500/40 transition-all">
-                            <div class="team-image-container relative overflow-hidden">
-                                <img src="/tudordumitru.webp" alt="Tudor Dumitru" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                            </div>
-                            <div class="p-6 text-left">
-                                <p class="text-blue-400 font-bold tracking-widest uppercase text-[10px] mb-2">Founder & Strategy Lead</p>
-                                <h3 class="text-xl font-extrabold mb-2">Tudor Dumitru</h3>
-                                <p class="text-slate-400 text-xs leading-relaxed">Architect of ROI-focused systems with a focus on global scaling.</p>
-                            </div>
-                        </div>
 
-                        <div class="glass overflow-hidden flex flex-col group hover:border-cyan-500/40 transition-all">
-                            <div class="team-image-container relative overflow-hidden">
-                                <img src="/filipe.webp" alt="Filipe Garcia" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                            </div>
-                            <div class="p-6 text-left">
-                                <p class="text-cyan-400 font-bold tracking-widest uppercase text-[10px] mb-2">Head of Media Buying</p>
-                                <h3 class="text-xl font-extrabold mb-2">Filipe Garcia</h3>
-                                <p class="text-slate-400 text-xs leading-relaxed">Technical expert in pixel infrastructure and high-budget scaling.</p>
-                            </div>
-                        </div>
+<section style="padding: clamp(72px, 10vw, 130px) 0 0; text-align: center; display: flex; flex-direction: column; align-items: center">
+<div style="display: inline-block; padding: 6px 16px; border-radius: 999px; background: #0033FF; font-size: 13px; font-weight: 600">Team</div>
+<p style="margin: 18px 0 0; max-width: 560px; font-size: 17px; line-height: 1.55; color: #B9C0CF">The people who build your campaigns are the people you talk to every week. No hand-offs to someone you've never met.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 30px">
+<span class="glass" style="padding: 10px 18px; border-radius: 999px; font-size: 14px; font-weight: 600">100+ businesses worked with</span>
+<span class="glass" style="padding: 10px 18px; border-radius: 999px; font-size: 14px; font-weight: 600">7+ years in online advertising</span>
+</div>
+</section>
 
-                        <div class="glass overflow-hidden flex flex-col group hover:border-purple-500/40 transition-all">
-                            <div class="team-image-container relative overflow-hidden">
-                                <img src="/vanessa.webp" alt="Vanessa Geambașu" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                            </div>
-                            <div class="p-6 text-left">
-                                <p class="text-purple-400 font-bold tracking-widest uppercase text-[10px] mb-2">Content Strategy Manager</p>
-                                <h3 class="text-xl font-extrabold mb-2">Vanessa Geambașu</h3>
-                                <p class="text-slate-400 text-xs leading-relaxed">Master of the attention economy and direct-response creative.</p>
-                            </div>
-                        </div>
-                    </div>
+<section style="padding: 32px 0 0">
+<div class="glass" style="border-radius: 36px; padding: clamp(20px, 3vw, 36px); display: flex; flex-wrap: wrap; gap: clamp(24px, 4vw, 56px); align-items: center">
+<div style="position: relative; flex: 1 1 360px; min-width: 0; max-width: 460px">
+<img src="../assets/549b64fd6c010ce79403c8d6dd96f933.jpg" alt="Tudor Dumitru speaking at an Online Lead Generation workshop" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%; border-radius: 26px; background: #B9BCC4">
 
-                    <!-- NEW MARKETS SECTION -->
-                    <div class="pt-16 border-t border-white/5">
-                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
-                            <div class="space-y-8">
-                                <div>
-                                    <h2 class="text-4xl md:text-5xl font-extrabold mb-6 leading-tight">
-                                        Markets <span class="text-gradient">We Are In</span>
-                                    </h2>
-                                    <div class="inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold tracking-wide text-cyan-100 chip mb-6">
-                                        🌎 Global Expansion
-                                    </div>
-                                    <p class="text-xl font-bold text-white mb-4">Discover Global Success with TD Media Agency 🚀</p>
-                                    <p class="text-slate-400 text-lg leading-relaxed mb-8">
-                                        From a local powerhouse in Amsterdam to an international Growth Partner, making waves in <strong>United Kingdom, Romania, Estonia, Netherlands & United Arab Emirates</strong>. Our capability to understand diverse markets for both local businesses and E-commerce stores has been the driving force behind our expansion.
-                                    </p>
-                                    <!-- MARKET EXPANSION IMAGE - REPLACED WITH worldmap.webp -->
-                                    <div class="relative group rounded-3xl overflow-hidden glass border-blue-500/20 mb-8">
-                                        <div class="absolute inset-0 bg-gradient-to-t from-[#030712] via-transparent to-transparent opacity-60 z-10"></div>
-                                        <img src="/worldmap.webp" alt="Global Market Growth" class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105">
-                                        <div class="absolute bottom-6 left-6 z-20">
-                                            <p class="text-white font-bold text-lg">Scalable Solutions Across Borders</p>
-                                            <p class="text-cyan-400 text-xs font-medium tracking-widest uppercase">Global Strategy</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="glass p-8 border-cyan-500/20">
-                                    <h3 class="text-xl font-bold mb-4 flex items-center gap-2">
-                                        <span class="text-cyan-400 italic">🗓️ Schedule Your Free Growth Call Now!</span>
-                                    </h3>
-                                    <p class="text-slate-400 mb-6">Take the first step towards unstoppable growth and prosperity with TD Media Agency. 🚀</p>
-                                    <a href="https://calendly.com/tudordumitru/discovery-call" target="_blank" class="w-full inline-block text-center rounded-2xl px-8 py-4 text-base font-bold text-white btn-primary">
-                                        Book Your Free Call
-                                    </a>
-                                </div>
-                            </div>
+</div>
+<div style="flex: 1.3 1 420px; min-width: 0">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #00E5FF">Meet the founder</div>
+<h2 style="margin: 10px 0 0; font-family: Montserrat, sans-serif; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.02; letter-spacing: -0.045em"><span style="font-weight: 800">Tudor Dumitru</span><br><span style="font-weight: 300; font-style: italic">Founder &amp; CEO</span></h2>
+<a class="lift" href="https://www.topuniversities.com/university-subject-rankings/communication-media-studies" style="margin-top: 22px; display: block; position: relative; overflow: hidden; border-radius: 24px; padding: 22px 24px; background: linear-gradient(135deg, rgba(0,71,255,0.45), rgba(0,27,140,0.35)); border: 1px solid rgba(0,229,255,0.45); color: #FFFFFF"><div aria-hidden="true" style="position: absolute; right: -30px; top: -30px; width: 140px; height: 140px; border-radius: 50%; background: radial-gradient(circle, rgba(0,229,255,0.35), rgba(0,229,255,0) 70%)"></div><div style="position: relative; display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; background: #00E5FF; color: #000000; font-size: 12px; font-weight: 800; letter-spacing: 0.04em">🏆 #1 MEDIA UNIVERSITY IN THE WORLD</div><div style="position: relative; margin-top: 12px; font-family: Montserrat, sans-serif; font-size: clamp(22px, 2.2vw, 28px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.15">Graduated from the University of Amsterdam</div><div style="position: relative; margin-top: 8px; font-size: 15px; color: #D6DAE4">Bachelor's degree in Media &amp; Information · Minor in Entrepreneurship &amp; Innovation</div><div style="position: relative; margin-top: 10px; font-size: 12.5px; color: #9AA1B2">Ranked #1 for Communication &amp; Media Studies · QS World University Rankings by Subject 2026 ↗</div></a>
+<p style="margin: 18px 0 0; font-size: 17px; color: #D6DAE4">7+ years in online advertising, plus further study at Vrije Universiteit Amsterdam (Master's in Digital Business &amp; Innovation). Tudor leads strategy for every account and trains clinic teams on real sales calls.</p>
 
-                            <div class="glass p-8 md:p-10">
-                                <h3 class="text-2xl font-bold mb-8">What you get for <span class="text-cyan-400 uppercase tracking-widest">FREE</span> in our Growth Call:</h3>
-                                <div class="space-y-6">
-                                    <div class="benefit-item p-4 rounded-xl border border-white/5 bg-white/[0.02]">
-                                        <h4 class="font-bold text-white flex items-center gap-3 mb-2">
-                                            <span class="text-xl">🎯</span> Irresistible Offers
-                                        </h4>
-                                        <p class="text-sm text-slate-400 leading-relaxed">Craft captivating and high-converting offers, ensuring your audience can't resist engaging with your local business or E-commerce store.</p>
-                                    </div>
-                                    <div class="benefit-item p-4 rounded-xl border border-white/5 bg-white/[0.02]">
-                                        <h4 class="font-bold text-white flex items-center gap-3 mb-2">
-                                            <span class="text-xl">⚙️</span> Sales Systems
-                                        </h4>
-                                        <p class="text-sm text-slate-400 leading-relaxed">Develop efficient and effective sales systems tailored to your business, guaranteeing a seamless and persuasive customer journey.</p>
-                                    </div>
-                                    <div class="benefit-item p-4 rounded-xl border border-white/5 bg-white/[0.02]">
-                                        <h4 class="font-bold text-white flex items-center gap-3 mb-2">
-                                            <span class="text-xl">📈</span> Tailor-Made Strategies
-                                        </h4>
-                                        <p class="text-sm text-slate-400 leading-relaxed">Propel your brand's visibility and reach with customized marketing strategies designed to attract your target audience like never before.</p>
-                                    </div>
-                                    <div class="benefit-item p-4 rounded-xl border border-white/5 bg-white/[0.02]">
-                                        <h4 class="font-bold text-white flex items-center gap-3 mb-2">
-                                            <span class="text-xl">👥</span> Social Media Growth
-                                        </h4>
-                                        <p class="text-sm text-slate-400 leading-relaxed">Unlock the full potential of social media with strategies that rapidly grow your audience and foster strong customer connections.</p>
-                                    </div>
-                                    <div class="benefit-item p-4 rounded-xl border border-white/5 bg-white/[0.02]">
-                                        <h4 class="font-bold text-white flex items-center gap-3 mb-2">
-                                            <span class="text-xl">🔗</span> High-Converting Funnels
-                                        </h4>
-                                        <p class="text-sm text-slate-400 leading-relaxed">Benefit from expertly designed funnels that optimize conversions, turning more leads into loyal customers.</p>
-                                    </div>
-                                    <div class="benefit-item p-4 rounded-xl border border-white/5 bg-white/[0.02]">
-                                        <h4 class="font-bold text-white flex items-center gap-3 mb-2">
-                                            <span class="text-xl">💰</span> Successful Paid Ads
-                                        </h4>
-                                        <p class="text-sm text-slate-400 leading-relaxed">Experience unprecedented success with paid ad campaigns, driving traffic and boosting revenue for your local business or E-commerce store.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </main>
-<footer class="py-20 px-6 relative bg-[#030712] border-t border-white/5 overflow-hidden">
-            <div class="absolute top-0 right-0 w-96 h-96 bg-blue-600/5 blur-[120px] rounded-full"></div>
-            
-            <div class="max-w-7xl mx-auto relative z-10">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-start mb-16">
-                    <div class="lg:col-span-4">
-                        <a href="javascript:void(0)" onclick="navigateTo('home')" class="inline-block mb-6">
-                            <img src="/tmp5js368bu (1).webp" alt="TD Media" class="h-8 w-auto">
-                        </a>
-                        <p class="text-slate-400 text-base max-w-sm leading-relaxed mb-8">
-                            A performance-first digital agency helping innovative brands dominate their markets through precision advertising and creative excellence.
-                        </p>
-                        <div class="flex gap-4">
-                            <a href="https://www.facebook.com/p/TD-Media-Agency-61567419676481/" target="_blank" class="social-glass" title="Facebook">
-                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0h-21.35C.597 0 0 .597 0 1.326v21.348C0 23.403.597 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.325-.597 1.325-1.326V1.326C24 .597 23.403 0 22.675 0z"/></svg>
-                            </a>
-                            <a href="https://www.linkedin.com/company/tdmediagency/" target="_blank" class="social-glass" title="LinkedIn">
-                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.454C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
-                            </a>
-                            <a href="https://www.instagram.com/tdmedia.io/" target="_blank" class="social-glass" title="Instagram">
-                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                            </a>
-                        </div>
-                    </div>
+</div>
+<div style="flex: 1 1 100%; min-width: 0; padding-top: 8px; border-top: 1px solid rgba(255,255,255,0.1)">
+<button class="moreb" onClick="{{ toggleMore }}" aria-expanded="{{ moreAria }}"><span>{{ moreLabel }}</span><span class="{{ moreArr }}" aria-hidden="true">↓</span></button>
+<sc-if value="{{ moreOpen }}" hint-placeholder-val="{{ false }}"><div class="morep"><div style="max-width: 760px"><div style="margin-top: 18px; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #00E5FF">Invited speaker</div>
+<p style="margin: 8px 0 0; font-size: 17px; color: #D6DAE4">Teaching the recipes behind our clients' success at world-class universities and events across the world. Tudor gives guest lectures at the University of Amsterdam and VU Amsterdam, runs masterclasses on lead generation, and speaks at events on marketing, AI and healthcare advertising.</p></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 18px"><div style="font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #00E5FF">On stage</div><div style="font-size: 13px; color: #8C93A6">Lectures, masterclasses &amp; panels</div></div>
+<div class="stgrid"><figure class="stg"><img src="../assets/f109bfc443a05913cc0497a3b549ed89.jpg" alt="Tudor Dumitru: Lead Generation Masterclass" loading="lazy"><figcaption><b>Lead Generation Masterclass</b><span>University of Amsterdam</span></figcaption></figure><figure class="stg"><img src="../assets/3eca0078c97a7f7744d94e39bf064fd1.jpg" alt="Tudor Dumitru speaking at Artifest Bucharest" loading="lazy"><figcaption><b>Artifest Bucharest</b><span>AI Festival</span></figcaption></figure><figure class="stg"><img src="../assets/1e9e69021686b49ba7247a94332de736.jpg" alt="Tudor Dumitru: WODA panel · Agentic AI" loading="lazy"><figcaption><b>WODA panel · Agentic AI</b><span>VU Amsterdam</span></figcaption></figure><figure class="stg"><img src="../assets/6d2af56fccb950e9d8b872986e66cbdd.jpg" alt="Tudor Dumitru: iStoma Future Summit" loading="lazy"><figcaption><b>iStoma Future Summit</b><span>Dental marketing</span></figcaption></figure><figure class="stg"><img src="../assets/db04fb728b2ea76baea4658c1c48eb0a.jpg" alt="Tudor Dumitru: Guest lecture" loading="lazy"><figcaption><b>Guest lecture</b><span>VU Amsterdam</span></figcaption></figure></div>
+</div></sc-if>
+</div>
+</div>
+</section>
 
-                    <div class="lg:col-span-2 lg:ml-auto">
-                        <h4 class="text-white font-bold mb-6">Navigation</h4>
-                        <ul class="space-y-4 text-slate-400">
-                            <li><a href="javascript:void(0)" onclick="navigateTo('home')" class="hover:text-white transition-colors">Home</a></li>
-                            <li><a href="javascript:void(0)" onclick="navigateTo('home', 'services')" class="hover:text-white transition-colors">Services</a></li>
-                            <li><a href="javascript:void(0)" onclick="navigateTo('home', 'portfolio')" class="hover:text-white transition-colors">Portfolio</a></li>
-                            <li><a href="javascript:void(0)" onclick="navigateTo('home', 'reviews')" class="hover:text-white transition-colors">Reviews</a></li>
-                            <li><a href="javascript:void(0)" onclick="navigateTo('team')" class="hover:text-white transition-colors">Our Team</a></li>
-                        </ul>
-                    </div>
+<section id="team" style="padding: 120px 0 0">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+<h2 style="margin: 0; font-family: Montserrat, sans-serif; font-size: clamp(38px, 5vw, 64px); line-height: 1.02; letter-spacing: -0.045em"><span style="font-weight: 800">The crew.</span> <span style="font-weight: 300; font-style: italic">Flip a card.</span></h2>
+<p style="margin: 0; max-width: 340px; color: #B9C0CF">Click or tap a card to see what each person owns on your account.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 18px; margin-top: 40px">
+<sc-for list="{{ team }}" as="m" hint-placeholder-count="4">
+<div class="{{ m.cls }}" style="flex: 1 1 240px; min-width: 0" onClick="{{ m.flip }}">
+<div class="fin">
+<div class="ff" style="border: 1px solid rgba(255,255,255,0.14); background: #0B0F1A">
+<img src="{{ m.photo }}" alt="{{ m.name }}" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%">
+<div style="position: absolute; left: 12px; right: 12px; bottom: 12px; border-radius: 18px; padding: 14px 16px; background: rgba(0,0,0,0.55); border: 1px solid rgba(255,255,255,0.18); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px)">
+<div style="font-family: Montserrat, sans-serif; font-size: 19px; font-weight: 700">{{ m.name }}</div><div style="font-size: 14px; color: #00E5FF; font-weight: 600">{{ m.role }}</div></div>
+</div>
+<div class="fb" style="{{ m.bg }}">
+<div style="height: 100%; box-sizing: border-box; padding: 26px; display: flex; flex-direction: column; justify-content: space-between">
+<div><div style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.8">What I own</div>
+<div style="margin-top: 8px; font-family: Montserrat, sans-serif; font-size: 24px; font-weight: 800; line-height: 1.1">{{ m.name }}</div></div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{ m.owns }}" as="o" hint-placeholder-count="3"><div style="display: flex; gap: 10px; align-items: center; font-size: 15px; font-weight: 600"><span style="width: 8px; height: 8px; border-radius: 50%; background: currentColor; flex-shrink: 0"></span>{{ o }}</div></sc-for>
+</div>
+<div style="font-size: 13px; opacity: 0.8">{{ m.role }}</div>
+</div>
+</div>
+</div>
+</div>
+</sc-for>
+</div>
+</section>
+<section style="padding: 120px 0 0">
+<h2 style="margin: 0; font-family: Montserrat, sans-serif; font-size: clamp(38px, 5vw, 62px); line-height: 1.02; letter-spacing: -0.045em"><span style="font-weight: 800">How we work</span> <span style="font-weight: 300; font-style: italic">with you.</span></h2>
+<div class="hw"><svg class="hwsvg" viewBox="0 0 1192 560" aria-hidden="true"><defs><linearGradient id="hwg" x1="0" x2="1"><stop offset="0" stop-color="#00E5FF" stop-opacity="0"/><stop offset=".5" stop-color="#00E5FF"/><stop offset="1" stop-color="#0047FF" stop-opacity="0"/></linearGradient></defs><circle cx="596" cy="280" r="120" fill="none" stroke="rgba(0,229,255,0.10)" stroke-dasharray="2 8"/><circle cx="596" cy="280" r="190" fill="none" stroke="rgba(0,71,255,0.12)" stroke-dasharray="2 10" class="hwspin"/><path d="M 596 280 C 381 280, 381 123, 167 123" stroke="rgba(0,229,255,0.16)" stroke-width="1.5" fill="none"/><path class="hwflow" d="M 596 280 C 381 280, 381 123, 167 123" stroke="url(#hwg)" stroke-width="2" fill="none" style="animation-delay: -0.0s"/><circle r="4" fill="#00E5FF" class="hwdot"><animateMotion dur="2.8s" begin="0.0s" repeatCount="indefinite" path="M 596 280 C 381 280, 381 123, 167 123" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/></circle><circle r="3" fill="#FFFFFF" class="hwdot"><animateMotion dur="2.8s" begin="1.4s" repeatCount="indefinite" path="M 596 280 C 381 280, 381 123, 167 123" keyPoints="1;0" keyTimes="0;1" calcMode="linear"/></circle><path d="M 596 280 C 811 280, 811 123, 1025 123" stroke="rgba(0,229,255,0.16)" stroke-width="1.5" fill="none"/><path class="hwflow" d="M 596 280 C 811 280, 811 123, 1025 123" stroke="url(#hwg)" stroke-width="2" fill="none" style="animation-delay: -0.6s"/><circle r="4" fill="#00E5FF" class="hwdot"><animateMotion dur="2.8s" begin="0.7s" repeatCount="indefinite" path="M 596 280 C 811 280, 811 123, 1025 123" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/></circle><circle r="3" fill="#FFFFFF" class="hwdot"><animateMotion dur="2.8s" begin="2.0999999999999996s" repeatCount="indefinite" path="M 596 280 C 811 280, 811 123, 1025 123" keyPoints="1;0" keyTimes="0;1" calcMode="linear"/></circle><path d="M 596 280 C 381 280, 381 437, 167 437" stroke="rgba(0,229,255,0.16)" stroke-width="1.5" fill="none"/><path class="hwflow" d="M 596 280 C 381 280, 381 437, 167 437" stroke="url(#hwg)" stroke-width="2" fill="none" style="animation-delay: -1.2s"/><circle r="4" fill="#00E5FF" class="hwdot"><animateMotion dur="2.8s" begin="1.4s" repeatCount="indefinite" path="M 596 280 C 381 280, 381 437, 167 437" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/></circle><circle r="3" fill="#FFFFFF" class="hwdot"><animateMotion dur="2.8s" begin="2.8s" repeatCount="indefinite" path="M 596 280 C 381 280, 381 437, 167 437" keyPoints="1;0" keyTimes="0;1" calcMode="linear"/></circle><path d="M 596 280 C 811 280, 811 437, 1025 437" stroke="rgba(0,229,255,0.16)" stroke-width="1.5" fill="none"/><path class="hwflow" d="M 596 280 C 811 280, 811 437, 1025 437" stroke="url(#hwg)" stroke-width="2" fill="none" style="animation-delay: -1.7999999999999998s"/><circle r="4" fill="#00E5FF" class="hwdot"><animateMotion dur="2.8s" begin="2.0999999999999996s" repeatCount="indefinite" path="M 596 280 C 811 280, 811 437, 1025 437" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/></circle><circle r="3" fill="#FFFFFF" class="hwdot"><animateMotion dur="2.8s" begin="3.4999999999999996s" repeatCount="indefinite" path="M 596 280 C 811 280, 811 437, 1025 437" keyPoints="1;0" keyTimes="0;1" calcMode="linear"/></circle></svg><div class="hwhub" aria-hidden="true"><span class="hwring"></span><span class="hwring" style="animation-delay: 1.2s"></span><div class="glass hwcore"><div style="font-size: 10px; color: #00E5FF; font-weight: 800; letter-spacing: 0.16em">ONE TEAM</div><div style="font-family: Montserrat, sans-serif; font-size: 16px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; text-align: center">You<br>+ TD Media</div></div></div><div class="glass hwn" style="left: 14%; top: 22%; animation-delay: 0.0s"><span class="hwping" aria-hidden="true" style="animation-delay: 0.0s"></span><div class="hwnum">1×</div><div style="font-family: Montserrat, sans-serif; font-size: 18px; font-weight: 700; margin-top: 6px">Strategy call a week</div><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #B9C0CF">You always know what's running and why.</p></div><div class="glass hwn" style="left: 86%; top: 22%; animation-delay: 0.7s"><span class="hwping" aria-hidden="true" style="animation-delay: 0.7s"></span><div class="hwnum">&lt;1h</div><div style="font-family: Montserrat, sans-serif; font-size: 18px; font-weight: 700; margin-top: 6px">Support response</div><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #B9C0CF">Questions get answered the same hour.</p></div><div class="glass hwn" style="left: 14%; top: 78%; animation-delay: 1.4s"><span class="hwping" aria-hidden="true" style="animation-delay: 1.4s"></span><div class="hwnum">1</div><div style="font-family: Montserrat, sans-serif; font-size: 18px; font-weight: 700; margin-top: 6px">Team, start to finish</div><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #B9C0CF">Ads, pages and CRM, all built by the same people.</p></div><div class="glass hwn" style="left: 86%; top: 78%; animation-delay: 2.0999999999999996s"><span class="hwping" aria-hidden="true" style="animation-delay: 2.0999999999999996s"></span><div class="hwnum">100%</div><div style="font-family: Montserrat, sans-serif; font-size: 18px; font-weight: 700; margin-top: 6px">Transparent reporting</div><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #B9C0CF">Your ad accounts, your data, every week.</p></div></div>
+</section>
 
-                    <div class="lg:col-span-3">
-                        <h4 class="text-white font-bold mb-6">Connect</h4>
-                        <ul class="space-y-4 text-slate-400">
-                            <li class="flex items-start gap-3">
-                                <a href="mailto:agencytdmedia@gmail.com" class="hover:text-white transition-colors">agencytdmedia@gmail.com</a>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-blue-400 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-                                <div>
-                                    <p class="mb-1">Amsterdam, Netherlands</p>
-                                    <p>Bucharest, Romania</p>
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
+<section id="contact" style="padding: 120px 0 0">
+<div style="display: flex; flex-wrap: wrap; gap: 18px">
+<div style="position: relative; overflow: hidden; flex: 1.4 1 420px; min-width: 0; border-radius: 36px; padding: clamp(32px, 5vw, 64px); background: linear-gradient(140deg, #0047FF, #001B8C)">
+<div aria-hidden="true" style="position: absolute; right: -80px; top: -80px; width: 280px; height: 280px; border-radius: 50%; border: 2px solid rgba(0,229,255,0.5)"></div>
+<h2 style="position: relative; margin: 0; font-family: Montserrat, sans-serif; font-size: clamp(38px, 5vw, 64px); line-height: 1; letter-spacing: -0.045em"><span style="font-weight: 800">Work with us.</span><br><span style="font-weight: 300; font-style: italic">Meet us on a call.</span></h2>
+<a class="btn" href="../contact/" style="position: relative; display: inline-flex; align-items: center; gap: 10px; margin-top: 28px; min-height: 56px; padding: 0 28px; border-radius: 999px; background: #FFFFFF; color: #000000; font-weight: 600">Book a FREE call
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+<div class="glass" style="flex: 1 1 320px; min-width: 0; border-radius: 36px; padding: clamp(32px, 4vw, 48px); display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+<div><div style="font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #00E5FF">Careers</div>
+<h3 style="margin: 10px 0 0; font-family: Montserrat, sans-serif; font-size: 30px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1">Want to join the team?</h3>
+<p style="margin: 10px 0 0; color: #B9C0CF">Send us your portfolio or CV and tell us what you'd like to work on.</p></div>
+<a class="glass btn" href="mailto:agencytdmedia@gmail.com" style="display: inline-flex; align-self: flex-start; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 999px; font-weight: 600">agencytdmedia@gmail.com</a>
+</div>
+</div>
+</section>
+</div>
 
-                    <div class="lg:col-span-3">
-                        <div class="glass p-6 border-blue-500/20">
-                            <h4 class="text-white font-bold mb-3">Scale your brand</h4>
-                            <p class="text-slate-400 text-sm mb-5">Ready for the next level? Book your audit.</p>
-                            <a href="https://calendly.com/tudordumitru/discovery-call" target="_blank" class="block text-center w-full rounded-xl py-3 text-sm font-bold text-white btn-primary">
-                                Book Now
-                            </a>
-                        </div>
-                    </div>
-                </div>
+<div style="position: relative; margin-top: 96px; padding: 22px 0; overflow: hidden; border-top: 1px solid rgba(255,255,255,0.1)">
+<div class="mq2" style="gap: 40px; font-family: Montserrat, sans-serif; font-size: 26px; font-weight: 700; letter-spacing: -0.01em; white-space: nowrap; color: rgba(255,255,255,0.55); animation-duration: 90s">
+<span>Meta Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>Google Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>TikTok Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>Funnels</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>CRM &amp; Automation</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>Meta Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>Google Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>TikTok Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>Funnels</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>CRM &amp; Automation</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>Meta Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>Google Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>TikTok Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>Funnels</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>CRM &amp; Automation</span><span style="color: rgba(0,229,255,0.4)">✦</span>
+<span>Meta Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>Google Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>TikTok Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>Funnels</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>CRM &amp; Automation</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>Meta Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>Google Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>TikTok Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>Funnels</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>CRM &amp; Automation</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>Meta Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>Google Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>TikTok Ads</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>Funnels</span><span style="color: rgba(0,229,255,0.4)">✦</span><span>CRM &amp; Automation</span><span style="color: rgba(0,229,255,0.4)">✦</span>
+</div>
+</div>
 
-                <div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
-                    <p class="text-slate-500 text-sm">
-                        © 2025 TD Media. All rights reserved.
-                    </p>
-                    <div class="flex gap-8 text-slate-500 text-xs uppercase tracking-widest font-bold">
-                        <a href="/privacy-policy" class="hover:text-white transition-colors">Privacy</a>
-                        <a href="/terms-of-service" class="hover:text-white transition-colors">Terms</a>
-                        <a href="/cookie-policy" class="hover:text-white transition-colors">Cookies</a>
-                    </div>
-                </div>
-            </div>
-        </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<sc-if value="{{ ckShow }}" hint-placeholder-val="{{ false }}"><div class="glass ckb" role="dialog" aria-label="Cookie consent"><div class="ckt">We use cookies</div><p>We use necessary cookies to run this site and, with your consent, analytics and marketing cookies (Google Analytics, Google Ads and Meta Pixel) to measure and improve our ads. <a href="../cookie-policy/">Cookie Policy</a></p><div class="ckbtns"><button onClick="{{ ckNecessary }}">Necessary only</button><button class="ckok" onClick="{{ ckAccept }}">Accept all</button></div></div></sc-if>
+<div class="fdock"><span class="langsw" role="group" aria-label="Language"><a href="./" class="on" aria-current="true" hreflang="en">EN</a><a href="../ro/team/" hreflang="ro">RO</a></span></div>
+<footer style="position: relative; max-width: 1240px; margin: 0 auto; padding: 48px 24px 48px; font-size: 14px; color: #B9C0CF">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 32px">
+<div><img src="../assets/ddf30c7ab5f7bdc74a23f3a05e4e49ed.webp" alt="TD Media Agency" style="display: block; height: 44px; width: auto"><div style="margin-top: 10px">Trident Digital Media S.R.L. · Amsterdam, Bucharest &amp; Barcelona</div></div>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 24px; padding-top: 12px"><a href="../case-studies/">Case studies</a><a href="../websites/">Websites</a><a href="../clients/">Clients</a><a href="../services/">Services</a><a href="#team">Team</a><a href="../contact/">Contact</a></nav>
+<div style="display: flex; gap: 10px">
+<a class="glass btn" href="https://www.facebook.com/p/TD-Media-Agency-61567419676481/" aria-label="TD Media on Facebook" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.5-1 1-1h2.3V2.1L14.2 2C10.9 2 10.2 4.4 10.2 6v2.5H8v3.8h2.2V22H14v-9.7h3l.4-3.8H14z"/></svg></a>
+<a class="glass btn" href="https://www.linkedin.com/company/tdmediagency/" aria-label="TD Media on LinkedIn" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM10 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></a>
+<a class="glass btn" href="https://www.instagram.com/tdmedia.io/" aria-label="TD Media on Instagram" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+</div>
+</div>
+<div style="margin-top: 36px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.1); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px">
+<div>© 2026 TD Media. All rights reserved.</div>
+<div style="display: flex; flex-wrap: wrap; gap: 22px"><a href="../privacy-policy/">Privacy</a><a href="../terms-of-service/">Terms</a><a href="../cookie-policy/">Cookies</a></div>
+</div>
+</footer>
+</div>
+</template>
+<script src="../js/preact.min.js"></script>
+<script src="../js/dc.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { aud: 'biz', flipped: -1, now: Date.now() }; }
+  componentDidMount() { this.tm = setInterval(() => this.setState({ now: Date.now() }), 1000); this.onScroll = () => { if (this.state.flipped < 0) return; const y = window.scrollY || document.documentElement.scrollTop || 0; if (this.fy == null) this.fy = y; if (Math.abs(y - this.fy) > 220) { this.fy = null; this.setState({ flipped: -1 }); } }; window.addEventListener('scroll', this.onScroll, { passive: true }); document.addEventListener('scroll', this.onScroll, { passive: true, capture: true }); }
+  componentWillUnmount() { clearInterval(this.tm); window.removeEventListener('scroll', this.onScroll); document.removeEventListener('scroll', this.onScroll, { capture: true }); }
+  _rv0() {
+    const T = [
+      { name: 'Tudor Dumitru', role: 'Founder & CEO', photo: '../assets/8c938a0c540e21e59015e729402c191f.jpg', owns: ['Growth strategy & offers', 'Sales training on real calls', 'Weekly strategy calls'], bg: { background: '#FFFFFF', color: '#000000' } },
+      { name: 'Filipe Garcia', role: 'Head of Media Buying', photo: '../assets/b2fefa21e402542c611b3997fd0483fe.webp', owns: ['Campaign builds', 'Budgets & bidding', 'Testing & scaling'], bg: { background: '#0033FF', color: '#FFFFFF' } },
+      { name: 'Vanessa Geambașu', role: 'Digital Marketing Specialist', photo: '../assets/82260d73a8c1c82a52b5c4155665d5df.jpg', owns: ['Campaign management', 'Weekly reporting', 'Creative briefs'], bg: { background: '#00E5FF', color: '#000000' } },
+      { name: 'Andreea Mitrofan', role: 'Social Media Manager', photo: '../assets/efdc65eff0cb72cb61b57bc2256530b1.jpg', owns: ['Content calendar', 'Publishing', 'Social design'], bg: { background: 'linear-gradient(160deg, #0047FF, #001B8C)', color: '#FFFFFF' } }
+    ];
+    const f = this.state.flipped;
+    const team = T.map((t, i) => Object.assign({}, t, { cls: 'fc' + (i === f ? ' flip' : ''), flip: () => { this.fy = null; this.setState({ flipped: f === i ? -1 : i }); } }));
+    const fmt = (tz) => { try { return new Date(this.state.now).toLocaleTimeString('en-GB', { timeZone: tz, hour: '2-digit', minute: '2-digit' }); } catch (e) { return '--:--'; } };
+    return {
+      team, timeAms: fmt('Europe/Amsterdam'), timeBuc: fmt('Europe/Bucharest'),
+      timeBcn: fmt('Europe/Madrid'), moreOpen: !!this.state.more, moreAria: this.state.more ? 'true' : 'false', moreLabel: this.state.more ? 'Show less' : 'Invited speaker · see Tudor on stage', moreArr: 'marr' + (this.state.more ? ' marron' : ''), toggleMore: () => this.setState({ more: !this.state.more }),
+      menuOpen: !!this.state.menu, menuClosed: !this.state.menu,
+      toggleMenu: () => this.setState({ menu: !this.state.menu }), closeMenu: () => this.setState({ menu: false }),
+      isClinics: this.state.aud === 'clinics', isBiz: this.state.aud === 'biz',
+      showClinics: () => this.setState({ aud: 'clinics' }), showBiz: () => this.setState({ aud: 'biz' })
+    };
+  }
+
+  renderVals() { const v = this._rv0() || {}; let s = this.state.ck; if (s === undefined) { try { s = !window.localStorage.getItem('td_consent'); } catch (e) { s = true; } } const keep = (x) => { try { window.localStorage.setItem('td_consent', x); } catch (e) {} this.setState({ ck: false }); }; v.ckShow = !!s; v.ckAccept = () => keep('all'); v.ckNecessary = () => keep('necessary'); return v; }
+}
+DC.mount(Component);
+</script>
 </body>
 </html>
