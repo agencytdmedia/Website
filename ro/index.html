@@ -563,7 +563,7 @@ button{font:inherit;cursor:pointer}
 <button class="glass btn" onClick="{{ calReset }}" style="margin-top: 24px; min-height: 48px; padding: 0 22px; border-radius: 999px; color: #FFFFFF; font-weight: 600; cursor: pointer">Alege altă oră</button>
 </div>
 </sc-if>
-<div style="margin-top: 16px; font-size: 12px; color: #6B7286; text-align: center">Previzualizare design. Pe site-ul live, orele libere vin din GoHighLevel și fiecare programare intră direct în CRM.</div>
+
 </div>
 </div>
 </section>
@@ -629,6 +629,8 @@ button{font:inherit;cursor:pointer}
 </template>
 <script src="../js/preact.min.js"></script>
 <script src="../js/dc.js"></script>
+<script src="../js/booking.js"></script>
+
 <script>
 class Component extends DCLogic {
   constructor(p) { super(p); this.state = { order: [0, 1, 2, 3, 4], pid: 0, aud: 'biz', caseId: 1, open: -1, t: 0, paused: false, cy: new Date().getFullYear(), cm: new Date().getMonth(), cday: null, cslot: null, cbooked: false, fname: '', femail: '', fphone: '' }; }
@@ -642,13 +644,13 @@ class Component extends DCLogic {
     for (let i = 0; i < clead; i++) calDays.push({ label: '', cls: 'dbtn', aria: 'empty', pick: () => {} });
     for (let d = 1; d <= cdim; d++) {
       const dt = new Date(cs.cy, cs.cm, d), wd = dt.getDay(), key = cs.cy + '-' + cs.cm + '-' + d;
-      const av = dt > ctoday && wd !== 0 && wd !== 6;
+      const av = dt >= ctoday && TDB.has(cs.cy, cs.cm, d);
       calDays.push({ label: String(d), aria: d + ' ' + CMON[cs.cm] + (av ? ', available' : ''), cls: 'dbtn' + (av ? ' dav' : '') + (cs.cday === key ? ' dsel' : ''), pick: av ? () => this.setState({ cday: key, cslot: null }) : () => {} });
     }
-    const calSlots = ['09:30', '10:30', '11:30', '13:00', '14:00', '15:30', '16:30', '17:30'].map((tm) => ({ t: tm, cls: 'sbtn' + (cs.cslot === tm ? ' ssel' : ''), pick: () => this.setState({ cslot: tm }) }));
+    TDB.ensure(this, cs.cy, cs.cm); const calSlots = TDB.times(cs.cday).map((tm) => ({ t: tm, cls: 'sbtn' + (cs.cslot === tm ? ' ssel' : ''), pick: () => { TDB.msg = ''; this.setState({ cslot: tm }); } }));
     let calDayLabel = 'Alege o zi', csum = '';
     if (cs.cday) { const pp = cs.cday.split('-').map(Number); csum = new Date(pp[0], pp[1], pp[2]).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }); calDayLabel = csum; }
-    const calSummary = cs.cday ? (cs.cslot ? csum + ' · ' + cs.cslot + ' (EET)' : csum + ' · pick a time') : 'Nicio oră aleasă încă';
+    const calSummary = TDB.msg ? TDB.msg : cs.cday ? (cs.cslot ? csum + ' · ' + cs.cslot + ' (EET)' : csum + ' · pick a time') : 'Nicio oră aleasă încă';
     const cCanPrev = cs.cy > ctoday.getFullYear() || cs.cm > ctoday.getMonth();
     const CASES = [
       { name: 'CMA DENT', kind: 'Implantologie', metric: '18.7×', short: 'ROI în prima lună', tag: 'Clinică de implantologie · Cluj-Napoca', story: '500 EUR pe lună pe Meta Ads au adus 26 de lead-uri și 8 consultații, la care au venit toți. 3 pacienți au acceptat oferta de implant de 2.990 EUR: aproximativ 9.370 EUR încasări din prima lună.', chips: ['Meta Ads', 'Strategie de ofertă', 'CRM & WhatsApp'], href: 'case-studies/#cma', bg: { background: '#FFFFFF', color: '#000000' } },
@@ -727,7 +729,7 @@ class Component extends DCLogic {
       calDays, calSlots, calDayLabel, calSummary, calMonth: CMON[cs.cm] + ' ' + cs.cy,
       calHasDay: !!cs.cday, calNoDay: !cs.cday, calCanBook: !!(cs.cday && cs.cslot && cs.fname.trim().length > 1 && /\S+@\S+\.\S+/.test(cs.femail) && cs.fphone.replace(/\D/g, '').length >= 9), calCantBook: !!!(cs.cday && cs.cslot && cs.fname.trim().length > 1 && /\S+@\S+\.\S+/.test(cs.femail) && cs.fphone.replace(/\D/g, '').length >= 9),
       calBooked: cs.cbooked, calNotBooked: !cs.cbooked,
-      calBook: () => this.setState({ cbooked: true }), calReset: () => this.setState({ cbooked: false, cslot: null }),
+      calBook: () => TDB.book(this, { name: cs.fname, email: cs.femail, phone: cs.fphone, day: cs.cday, slot: cs.cslot }, 'cbooked', 'cslot'), calReset: () => this.setState({ cbooked: false, cslot: null }),
       calPrev: () => { if (!cCanPrev) return; const m = cs.cm === 0 ? 11 : cs.cm - 1, y = cs.cm === 0 ? cs.cy - 1 : cs.cy; this.setState({ cm: m, cy: y, cday: null, cslot: null }); },
       calNext: () => { const m = cs.cm === 11 ? 0 : cs.cm + 1, y = cs.cm === 11 ? cs.cy + 1 : cs.cy; this.setState({ cm: m, cy: y, cday: null, cslot: null }); },
       pActive: PILLX[pid],

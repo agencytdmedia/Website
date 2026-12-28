@@ -188,7 +188,7 @@ button{font:inherit;cursor:pointer}
 <button class="glass btn" onClick="{{ reset }}" style="margin-top: 24px; min-height: 48px; padding: 0 22px; border-radius: 999px; color: #FFFFFF; font-weight: 600; cursor: pointer">Pick another time</button>
 </div>
 </sc-if>
-<div style="margin-top: 16px; font-size: 12px; color: #6B7286; text-align: center">Design preview. On the live site, open times come from GoHighLevel and every booking goes straight into the CRM.</div>
+
 </div>
 </section>
 
@@ -236,6 +236,8 @@ button{font:inherit;cursor:pointer}
 </template>
 <script src="../js/preact.min.js"></script>
 <script src="../js/dc.js"></script>
+<script src="../js/booking.js"></script>
+
 <script>
 class Component extends DCLogic {
   constructor(p) {
@@ -252,16 +254,16 @@ class Component extends DCLogic {
     for (let i = 0; i < lead; i++) days.push({ label: '', cls: 'dbtn', aria: 'empty', pick: () => {} });
     for (let d = 1; d <= dim; d++) {
       const dt = new Date(st.y, st.m, d), wd = dt.getDay(), key = st.y + '-' + st.m + '-' + d;
-      const av = dt > today && wd !== 0 && wd !== 6;
+      const av = dt >= today && TDB.has(st.y, st.m, d);
       days.push({ label: String(d), aria: d + ' ' + MONTHS[st.m] + (av ? ', available' : ''),
         cls: 'dbtn' + (av ? ' dav' : '') + (st.day === key ? ' dsel' : ''),
         pick: av ? () => this.setState({ day: key, slot: null }) : () => {} });
     }
     const T = ['09:30', '10:30', '11:30', '13:00', '14:00', '15:30', '16:30', '17:30'];
-    const slots = T.map((t) => ({ t, cls: 'sbtn' + (st.slot === t ? ' ssel' : ''), pick: () => this.setState({ slot: t }) }));
+    TDB.ensure(this, st.y, st.m); const slots = TDB.times(st.day).map((t) => ({ t, cls: 'sbtn' + (st.slot === t ? ' ssel' : ''), pick: () => { TDB.msg = ''; this.setState({ slot: t }); } }));
     let dayLabel = 'Select a day', sumDay = '';
     if (st.day) { const p = st.day.split('-').map(Number); const dt = new Date(p[0], p[1], p[2]); sumDay = dt.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }); dayLabel = sumDay; }
-    const summary = st.day ? (st.slot ? sumDay + ' · ' + st.slot + ' (EET)' : sumDay + ' · pick a time') : 'No time selected yet';
+    const summary = TDB.msg ? TDB.msg : st.day ? (st.slot ? sumDay + ' · ' + st.slot + ' (EET)' : sumDay + ' · pick a time') : 'No time selected yet';
     const FQ = [
       ['Is the call really free?', 'Yes. It is a 30-minute call with no obligation. You leave with clear next steps either way.'],
       ['What should I prepare?', 'If you can, give us view access to your ad accounts and tell us your monthly budget and the services you want to grow.'],
@@ -280,7 +282,7 @@ class Component extends DCLogic {
       hasDay: !!st.day, noDay: !st.day,
       canBook: !!(st.day && st.slot && st.fname.trim().length > 1 && /\S+@\S+\.\S+/.test(st.femail) && st.fphone.replace(/\D/g, '').length >= 9), cantBook: !!!(st.day && st.slot && st.fname.trim().length > 1 && /\S+@\S+\.\S+/.test(st.femail) && st.fphone.replace(/\D/g, '').length >= 9),
       booked: st.booked, notBooked: !st.booked,
-      book: () => this.setState({ booked: true }),
+      book: () => TDB.book(this, { name: st.fname, email: st.femail, phone: st.fphone, day: st.day, slot: st.slot }, 'booked', 'slot'),
       reset: () => this.setState({ booked: false, slot: null }),
       prevMonth: () => { if (!canMovePrev) return; const m = st.m === 0 ? 11 : st.m - 1, y = st.m === 0 ? st.y - 1 : st.y; this.setState({ m, y, day: null, slot: null }); },
       nextMonth: () => { const m = st.m === 11 ? 0 : st.m + 1, y = st.m === 11 ? st.y + 1 : st.y; this.setState({ m, y, day: null, slot: null }); },
