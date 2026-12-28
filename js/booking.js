@@ -22,6 +22,20 @@
   }
   window.TDB = {
     ensure: function (comp, y, m) { if (comps.indexOf(comp) < 0) comps.push(comp); load(y, m); },
+    days: function (comp, y, m) { if (comps.indexOf(comp) < 0) comps.push(comp); load(y, m); var c = cache[mkey(y, m)]; return c === undefined ? null : c; },
+    submit: function (f) {
+      return fetch(API + '/book', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name: f.name, email: f.email, phone: f.phone, startTime: f.iso, tz: TZ, website: '' })
+      })
+        .then(function (r) { return r.json().catch(function () { return {}; }); })
+        .then(function (j) {
+          if (j && j.ok) { try { if (window.gtag) gtag('event', 'generate_lead', { method: 'website_booking' }); if (window.fbq) fbq('track', 'Schedule'); } catch (e) {} }
+          if (j && (j.ok || j.error === 'slot_taken')) load(f.y, f.m, true);
+          return j || {};
+        })
+        .catch(function () { return { ok: false, error: 'network' }; });
+    },
     has: function (y, m, d) { var c = cache[mkey(y, m)]; var s = c && c[dkey(y, m, d)]; return !!(s && s.length); },
     loadingMonth: function (y, m) { return !cache[mkey(y, m)]; },
     times: function (stateDay) {
