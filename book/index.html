@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TD Media — Book a call</title>
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../favicon-192.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000000}
+a{color:#FFFFFF;text-decoration:none}a:hover{color:#00E5FF}
+button{font:inherit;cursor:pointer}
+.glass{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.13);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%)}
+.lift{transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .4s}.lift:hover{transform:translateY(-6px);border-color:rgba(0,229,255,0.6)}
+.btn{transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-2px);box-shadow:0 14px 44px rgba(0,51,255,0.55)}
+.tc{position:absolute;width:176px;height:216px;border-radius:26px;box-sizing:border-box;padding:20px;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;box-shadow:0 24px 60px rgba(0,0,0,0.5)}
+.tc:hover{transform:rotate(0deg) translateY(-14px) scale(1.08)!important;z-index:20;box-shadow:0 30px 80px rgba(0,51,255,0.55)}
+.pc{flex:0 0 auto;width:200px;height:280px;margin:10px 6px;border-radius:26px;border:0;padding:0;overflow:hidden;color:#FFFFFF;font:inherit;transition:transform .55s cubic-bezier(.2,.8,.2,1),box-shadow .55s;box-shadow:0 22px 60px rgba(0,0,0,0.55)}
+.pc:hover{transform:translateY(-16px) rotate(0deg)!important;z-index:6}
+.q0{transform:rotate(-12deg) translateY(36px)}.q1{transform:rotate(-6deg) translateY(10px)}.q2{transform:rotate(0deg)}.q3{transform:rotate(6deg) translateY(10px)}.q4{transform:rotate(12deg) translateY(36px)}
+.pon{transform:translateY(-30px) scale(1.08)!important;z-index:7;box-shadow:0 30px 90px rgba(0,51,255,0.65),0 0 0 3px #00E5FF}
+@media (max-width: 760px){.pdeck{min-height:0!important;flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;scroll-snap-type:x mandatory;margin:30px -24px 0!important;padding:40px 40px 60px!important;scrollbar-width:none}.pdeck::-webkit-scrollbar{display:none}.pc{scroll-snap-align:center;margin:0 -6px}}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.mq{display:flex;width:max-content;animation:mq 38s linear infinite}.mq:hover{animation-play-state:paused}.mq2{display:flex;width:max-content;animation:mq 26s linear infinite reverse}
+.fan{flex:0 0 auto;width:200px;height:290px;margin:0 -14px;border-radius:26px;border:0;padding:0;overflow:hidden;text-align:left;color:#FFFFFF;transition:transform .55s cubic-bezier(.2,.8,.2,1),width .55s,height .55s,box-shadow .55s;box-shadow:0 20px 50px rgba(0,0,0,0.55)}
+.fan:hover{transform:translateY(-12px) rotate(0deg)!important}
+.f0{transform:rotate(-8deg) translateY(30px)}.f1{transform:rotate(-4deg) translateY(10px)}.f2{transform:rotate(3deg) translateY(10px)}.f3{transform:rotate(7deg) translateY(30px)}
+.fon{width:270px;height:370px;z-index:5;transform:none!important;box-shadow:0 30px 90px rgba(0,51,255,0.6)}
+.stage{position:relative;height:600px;perspective:1600px;overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}.stage:active{cursor:grabbing}.stage img{-webkit-user-drag:none;pointer-events:none}
+.tq{position:absolute;top:20px;left:50%;width:340px;margin-left:-170px;border-radius:28px;padding:18px;box-sizing:border-box;transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .8s;transform-style:preserve-3d}
+.c0{transform:translateX(0) scale(1);z-index:5}.cr1{transform:translateX(330px) rotateY(-30deg) scale(.84);z-index:4;opacity:.75}.cl1{transform:translateX(-330px) rotateY(30deg) scale(.84);z-index:4;opacity:.75}
+.ch{transform:translateX(0) scale(.5);opacity:0;z-index:1;pointer-events:none}.cr2{transform:translateX(590px) rotateY(-44deg) scale(.68);z-index:3;opacity:.35}.cl2{transform:translateX(-590px) rotateY(44deg) scale(.68);z-index:3;opacity:.35}
+.tl{transform:rotate(-3deg)}.tr{transform:rotate(3deg)}
+.mi{display:flex;align-items:center;gap:14px;padding:10px 12px;border-radius:16px;transition:background .2s}.mi:hover,.mi:active{background:rgba(255,255,255,.08)}.mpanel{-webkit-backdrop-filter:blur(24px) saturate(1.4);backdrop-filter:blur(24px) saturate(1.4);animation:mdrop .25s cubic-bezier(.2,.8,.2,1)}@keyframes mdrop{0%{opacity:0;transform:translateY(-8px)}100%{opacity:1;transform:none}}.fin{width:100%;box-sizing:border-box;min-height:48px;padding:0 16px;border-radius:14px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:#FFFFFF;font:inherit;font-size:15px;outline:none;transition:border-color .2s,background .2s}.fin::placeholder{color:#7D8498}.fin:focus{border-color:#00E5FF;background:rgba(0,229,255,.06)}.ndd{position:relative;display:inline-flex;align-items:center}.ndd>a{display:inline-flex;align-items:center;gap:5px}.ndd>a svg{transition:transform .2s}.nddm{position:absolute;top:100%;left:50%;transform:translate(-50%,6px);margin-top:10px;min-width:240px;padding:8px;border-radius:18px;background:rgba(0,8,40,0.97)!important;box-shadow:0 24px 60px rgba(0,0,0,.55);display:flex;flex-direction:column;gap:2px;opacity:0;visibility:hidden;transition:opacity .18s,transform .18s,visibility .18s;z-index:60}.nddm::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}.ndd:hover .nddm,.ndd:focus-within .nddm{opacity:1;visibility:visible;transform:translate(-50%,0)}.ndd:hover>a svg{transform:rotate(180deg)}.nddm a{display:flex;flex-direction:column;padding:10px 12px;border-radius:12px;color:#FFFFFF}.nddm a:hover{background:rgba(255,255,255,0.08);color:#FFFFFF}.nddm b{font-family:Montserrat,sans-serif;font-size:15px;font-weight:600}.nddm small{margin-top:2px;font-size:12.5px;color:#8C93A6}.tdfaq .fqk{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#00E5FF}.tdfaq .fqh{margin:12px 0 0;font-family:Montserrat,sans-serif;font-size:clamp(36px,5vw,60px);line-height:1.02;letter-spacing:-.045em;color:#FFFFFF}.az{margin-top:32px;border-radius:28px;padding:clamp(22px,3vw,34px)}.azk{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#00E5FF}.azt{margin-top:6px;font-family:Montserrat,sans-serif;font-size:clamp(20px,2.2vw,26px);font-weight:700;color:#FFFFFF}.azsvg{display:block;width:100%;height:auto;margin-top:12px}.azbridge{stroke-dasharray:300;stroke-dashoffset:300;animation:azdraw 4.5s ease-in-out infinite}@keyframes azdraw{0%,22%{stroke-dashoffset:300;opacity:.2}55%,88%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}.azhole{transform-origin:450px 112px;animation:azhole 2.2s ease-in-out infinite}@keyframes azhole{50%{transform:scale(1.06);opacity:.75}}.azglow{transform-origin:810px 100px;animation:azglow 2.6s ease-in-out infinite}@keyframes azglow{50%{transform:scale(1.25);opacity:.6}}.azcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}.azcols b{display:block;font-family:Montserrat,sans-serif;font-size:16px;color:#FFFFFF}.azcols span{display:block;margin-top:4px;font-size:14px;line-height:1.45;color:#B9C0CF}.azcols div:nth-child(2){text-align:center}.azcols div:nth-child(3){text-align:right}@media (max-width:760px){.azcols{grid-template-columns:1fr}.azcols div:nth-child(n){text-align:left}}@media (prefers-reduced-motion:reduce){.azbridge,.azhole,.azglow{animation:none;stroke-dashoffset:0}}.fql{margin-top:16px;display:flex;flex-direction:column;gap:12px}.fq{border-radius:22px;overflow:hidden}.fq summary{list-style:none;cursor:pointer;min-height:68px;padding:18px 24px;display:flex;align-items:center;gap:18px;color:#FFFFFF}.fq summary::-webkit-details-marker{display:none}.fqq{flex:1;font-family:Montserrat,sans-serif;font-size:19px;font-weight:600}.fqi{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.22);transition:transform .2s,background .2s}.fq[open] .fqi{transform:rotate(45deg);background:#0033FF;border-color:#0033FF}.fqa{margin:0;padding:0 24px 22px;color:#B9C0CF;font-size:16px;line-height:1.6}.ckb{position:fixed;left:20px;bottom:20px;z-index:200;max-width:420px;padding:20px 22px;border-radius:22px;background:rgba(0,8,40,.94)!important;box-shadow:0 24px 70px rgba(0,0,0,.6)}.ckt{font-family:Montserrat,sans-serif;font-size:17px;font-weight:700;color:#FFFFFF}.ckb p{margin:6px 0 0;font-size:13.5px;line-height:1.5;color:#B9C0CF}.ckb p a{color:#FFFFFF;text-decoration:underline}.ckbtns{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}.ckbtns button{flex:1;min-height:42px;padding:0 16px;border-radius:999px;font-family:Montserrat,sans-serif;font-size:14px;font-weight:700;cursor:pointer;border:1px solid rgba(255,255,255,.25);background:transparent;color:#FFFFFF}.ckbtns .ckok{background:#FFFFFF;color:#001B8C;border-color:#FFFFFF}@media (max-width:760px){.ckb{left:12px;right:12px;bottom:12px;max-width:none}}.ctph{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.ctph .tel{font-family:Montserrat,sans-serif;font-size:clamp(18px,2vw,22px);font-weight:700}.wab{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:linear-gradient(135deg,#0047FF,#001B8C);border:1px solid rgba(0,229,255,.45);color:#FFFFFF!important;font-weight:700;font-size:14.5px}.lgtabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.lgtabs a{padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);font-size:14px;font-weight:600;color:#B9C0CF}.lgtabs a.on{background:#FFFFFF;color:#001B8C;border-color:#FFFFFF}.legal{max-width:860px;margin:0 auto;padding:130px 0 0}.legal h1{margin:16px 0 0;font-family:Montserrat,sans-serif;font-size:clamp(40px,6vw,72px);line-height:1;letter-spacing:-.045em;font-weight:800}.legal .lgmeta{margin:14px 0 0;color:#9AA1B2;font-size:15px}.legal .lgbody{margin-top:36px;border-radius:28px;padding:clamp(22px,4vw,48px)}.legal h2{margin:34px 0 10px;font-family:Montserrat,sans-serif;font-size:22px;font-weight:700;letter-spacing:-.02em;color:#FFFFFF}.legal h2:first-child{margin-top:0}.legal h3{margin:22px 0 8px;font-family:Montserrat,sans-serif;font-size:17px;font-weight:700;color:#00E5FF}.legal p,.legal li{font-size:15.5px;line-height:1.7;color:#C9CEDA}.legal p{margin:8px 0}.legal ul{margin:8px 0;padding-left:22px}.legal li{margin:6px 0}.legal li b{color:#FFFFFF}.lgtbl{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}.lgwrap{overflow-x:auto}.lgtbl th,.lgtbl td{padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,.1);vertical-align:top;color:#C9CEDA}.lgtbl th{color:#FFFFFF;font-weight:700;background:rgba(255,255,255,.05)}.lgtbl td:first-child{font-family:ui-monospace,Menlo,monospace;color:#FFFFFF}.phw{grid-column:1 / -1;display:flex;gap:8px;align-self:start;height:50px}.phw .fcc{flex:0 0 auto;width:112px;padding:0 26px 0 12px!important;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2712%27 height=%2712%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%23B9C0CF%27 stroke-width=%273%27 stroke-linecap=%27round%27%3E%3Cpath d=%27M6 9l6 6 6-6%27/%3E%3C/svg%3E")!important;background-repeat:no-repeat!important;background-position:right 10px center!important}.phw .fcc option{background:#001B8C;color:#FFFFFF}.phw input{flex:1;min-width:0}.bkc{display:grid;grid-template-columns:300px minmax(0,1fr);max-width:1080px;margin:0 auto;border-radius:28px;overflow:hidden;box-shadow:0 40px 120px rgba(0,51,255,0.3);text-align:left}.bkp{padding:30px 28px;border-right:1px solid rgba(255,255,255,0.1);display:flex;flex-direction:column;gap:6px}.bkav{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid #00E5FF}.bkhost{margin-top:10px;font-size:14px;font-weight:600;color:#8C93A6}.bkt{margin:0;font-family:Montserrat,sans-serif;font-size:24px;font-weight:800;letter-spacing:-0.02em;line-height:1.15}.bkmeta{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:14.5px;font-weight:600;color:#D6DAE4}.bkmeta li{display:flex;align-items:flex-start;gap:10px}.bkmeta svg{flex-shrink:0;width:18px;height:18px;color:#8C93A6;margin-top:1px}.bkmeta li.bkpk{color:#00E5FF}.bkmeta li.bkpk svg{color:#00E5FF}.bkdesc{margin:14px 0 0;font-size:14px;line-height:1.55;color:#B9C0CF}.bksteps{margin-top:18px;padding-top:18px;border-top:1px solid rgba(255,255,255,0.1);display:flex;flex-direction:column;gap:12px}.bkk{font-size:11.5px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#00E5FF}.bkst{display:flex;gap:10px;font-size:13px;line-height:1.45;color:#B9C0CF}.bkst b{display:block;color:#FFFFFF;font-size:14px}.bkst i{flex-shrink:0;width:24px;height:24px;border-radius:8px;background:rgba(0,71,255,0.35);color:#FFFFFF;font-style:normal;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center}.bkm{padding:30px 30px 26px;min-width:0}.bkh{font-family:Montserrat,sans-serif;font-size:20px;font-weight:700}.bkg{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:20px}.bkc.hd .bkg{grid-template-columns:minmax(0,1fr) 230px}.bkmon{display:flex;align-items:center;justify-content:center;gap:18px}.bkmon span{min-width:150px;text-align:center;font-weight:700;font-size:15px}.bknav{width:38px;height:38px;border-radius:50%;border:0;background:rgba(0,71,255,0.22);color:#FFFFFF;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s}.bknav:hover{background:rgba(0,71,255,0.45)}.bknav.off{background:transparent;color:#4A5064;cursor:default}.bkwd,.bkds{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px 4px;justify-items:center}.bkwd{margin-top:18px;font-size:11px;font-weight:700;letter-spacing:.06em;color:#8C93A6}.bkds{margin-top:10px}.bkd{position:relative;width:100%;max-width:46px;aspect-ratio:1;border:0;border-radius:50%;background:transparent;color:#5A6175;font-family:Montserrat,sans-serif;font-size:15px;font-weight:500;padding:0;cursor:default}.bkd.av{background:rgba(0,71,255,0.22);color:#FFFFFF;font-weight:700;cursor:pointer;transition:background .2s,transform .15s}.bkd.av:hover{background:rgba(0,71,255,0.5)}.bkd.sel{background:linear-gradient(135deg,#0047FF,#001B8C);color:#FFFFFF;font-weight:800;box-shadow:0 0 0 2px rgba(0,229,255,0.55)}.bkd.td::after{content:"";position:absolute;left:50%;bottom:5px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:#00E5FF}.bkd.ph{visibility:hidden}.bkno{margin-top:14px;font-size:13.5px;color:#B9C0CF;text-align:center}.bkno button{margin-left:6px;border:0;background:none;color:#00E5FF;font-weight:700;cursor:pointer;font-size:13.5px}.bktz{margin-top:18px}.bktz label{display:block;font-size:13px;font-weight:700}.bktz select{margin-top:6px;max-width:100%;border:0;background:transparent;color:#D6DAE4;font-family:inherit;font-size:13.5px;padding:4px 0;cursor:pointer;outline:none}.bktz select option{background:#001B8C;color:#FFFFFF}.bkti{display:none;flex-direction:column;min-width:0}.bkc.hd .bkti{display:flex}.bkth{display:flex;align-items:center;gap:10px;min-height:38px;font-size:15px;font-weight:600}.bkbk{display:none;flex-shrink:0;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,0.16);background:rgba(255,255,255,0.06);color:#FFFFFF;align-items:center;justify-content:center;cursor:pointer}.bktzm{display:none}.bkls{margin-top:12px;max-height:372px;overflow-y:auto;display:flex;flex-direction:column;gap:9px;padding-right:6px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,0.25) transparent}.bksl{display:flex;gap:8px;flex-shrink:0}.bks{flex:1;min-width:0;height:50px;border-radius:12px;border:1px solid rgba(0,229,255,0.5);background:transparent;color:#00E5FF;font-family:Montserrat,sans-serif;font-size:15.5px;font-weight:700;cursor:pointer;transition:border-color .15s,background .15s,flex .25s}.bks:hover{border-color:#00E5FF;background:rgba(0,229,255,0.08)}.bkn{display:none;flex:1;min-width:0;height:50px;border-radius:12px;border:0;background:linear-gradient(135deg,#0047FF,#001B8C);color:#FFFFFF;font-family:Montserrat,sans-serif;font-size:15px;font-weight:700;cursor:pointer;animation:bkin .25s ease}.bksl.on .bks{background:rgba(255,255,255,0.14);border-color:transparent;color:#FFFFFF}.bksl.on .bkn{display:block}@keyframes bkin{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}.bkfh{display:flex;align-items:center;gap:12px}.bkfh .bkbk{display:inline-flex}.bkfp{display:none}.bkfm{display:grid;gap:12px;margin-top:20px;max-width:460px}.bkfm label{display:block;font-size:13.5px;font-weight:700;margin-bottom:6px}.bkgo{margin-top:20px;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 30px;border-radius:999px;border:0;background:linear-gradient(135deg,#0047FF,#001B8C);color:#FFFFFF;font-family:Montserrat,sans-serif;font-size:16px;font-weight:700;cursor:pointer}.bkgo.off{opacity:.45}.bkgo.busy{opacity:.7;cursor:wait}.bkmsg{margin-top:14px;padding:12px 14px;border-radius:12px;background:rgba(255,77,77,0.12);color:#FFB3B3;font-size:14px;max-width:460px}.bkok{padding:30px 10px;text-align:center;display:flex;flex-direction:column;align-items:center}.bknote{grid-column:1/-1;padding:0 0 18px;font-size:12px;color:#6B7286;text-align:center}@media (max-width:900px){.bkc{grid-template-columns:minmax(0,1fr);border-radius:24px}.bkp{padding:16px 18px;border-right:0;border-bottom:1px solid rgba(255,255,255,0.1);display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;align-items:center}.bkav{grid-row:1/3;width:46px;height:46px}.bkhost{margin:0;font-size:12.5px}.bkt{font-size:18px}.bkmeta{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:12.5px}.bkmeta svg{width:15px;height:15px}.bkdesc,.bksteps{display:none}.bkm{padding:16px 16px 18px}.bkh{font-size:17px}.bkg{margin-top:12px;gap:0}.bkc.hd .bkg{grid-template-columns:minmax(0,1fr)}.bkc .bkti{display:none}.bkc.vt .bkti{display:flex}.bkc.vt .bkcal,.bkc.vt .bkh{display:none}.bkbk{display:inline-flex}.bktzm{display:block;margin-top:4px;font-size:12.5px;color:#8C93A6}.bkls{max-height:none;overflow:visible;padding-right:0}.bkd{max-width:44px}.bkwd{margin-top:12px}.bktz{margin-top:12px}.bkmeta li.bkpk{display:none}.bkfp{display:block;margin-top:12px;font-size:14px;font-weight:600;color:#00E5FF}.bkgo{width:100%}}.fdock{position:fixed;right:20px;bottom:20px;z-index:190;display:flex;align-items:center;gap:6px;padding:4px;border-radius:999px;background:rgba(0,8,40,0.82);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.18);box-shadow:0 14px 40px rgba(0,0,0,0.5)}.langsw{display:inline-flex;align-items:center;gap:2px}.langsw a{display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;padding:0 8px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.04em;color:#B9C0CF}.langsw a.on{background:#FFFFFF;color:#001B8C}.langsw a:hover{color:#00E5FF}.langsw a.on:hover{color:#001B8C}.fdsep{width:1px;height:24px;background:rgba(255,255,255,0.18)}.fdwa{position:relative;display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:#25D366;color:#FFFFFF!important;box-shadow:0 8px 24px rgba(37,211,102,0.45);transition:transform .2s}.fdwa:hover{transform:scale(1.07)}.fdwa svg{width:24px;height:24px}.fdwa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:fdping 2.4s ease-out infinite}@keyframes fdping{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.6);opacity:0}}@media (prefers-reduced-motion:reduce){.fdwa::before{animation:none}}@media (max-width:760px){.fdock{right:12px;bottom:12px}}.burger{display:none}.fdock,.ckb{display:none!important}@media (max-width:900px){.cthero>div:first-child{display:none!important}.cthero h1{margin-top:0!important}}.navlinks{display:flex}
+@media (max-width: 1180px){.navlinks{display:none}.burger{display:inline-flex}}
+@media (max-width: 760px){.navcta{display:none!important}.navl{gap:12px!important}.logo img{height:32px!important}}
+@media (max-width: 480px){.seg button{padding:0 10px!important;font-size:12px!important;min-height:36px!important}.navbar{padding:8px 8px 8px 14px!important}.navl{gap:8px!important}.logo img{height:28px!important}.burger{width:40px!important;height:40px!important}}
+@media (max-width: 370px){.logo img{height:22px!important}.navl{gap:6px!important}.seg button{padding:0 8px!important;font-size:11.5px!important}.navbar{padding:6px 6px 6px 12px!important}}
+@media (max-width: 900px){.arc{display:none}.fan{width:150px;height:220px}.fon{width:200px;height:290px}}
+
+.fc{perspective:1400px;cursor:pointer}.fin{position:relative;width:100%;aspect-ratio:4/5.6;transition:transform .8s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.fc:hover .fin,.fc.flip .fin{transform:rotateY(180deg)}
+.ff,.fb{position:absolute;inset:0;border-radius:26px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.fb{transform:rotateY(180deg)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width: 760px){.tfloat{display:none!important}}
+
+.cal button{font:inherit}
+.dbtn{aspect-ratio:1;border-radius:12px;border:1px solid transparent;background:transparent;color:#4A5065;font-size:14px;font-weight:600;cursor:default}
+.dav{color:#FFFFFF;background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.1);cursor:pointer;transition:background .2s,transform .2s}.dav:hover{background:rgba(0,51,255,.45);transform:translateY(-2px)}
+.dsel{background:#0033FF!important;border-color:#00E5FF!important;color:#FFFFFF;box-shadow:0 8px 24px rgba(0,51,255,.5)}
+.sbtn{min-height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:#FFFFFF;font-size:14px;font-weight:600;cursor:pointer;transition:background .2s}.sbtn:hover{background:rgba(0,229,255,.15)}
+.ssel{background:#00E5FF!important;color:#000000!important;border-color:#00E5FF!important}
+@keyframes pop{0%{transform:scale(.6);opacity:0}100%{transform:scale(1);opacity:1}}
+@media (max-width: 900px){.cal{order:-1}}</style>
+<meta name="robots" content="noindex">
+</head>
+<body>
+<div id="app"></div>
+<template id="dc-template">
+<div style="position: relative; overflow: hidden; min-height: 100vh; background: #000000; color: #FFFFFF; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.55"><div class="bookpg" style="max-width: 1120px; margin: 0 auto; padding: 0 clamp(10px, 3vw, 24px)">
+<div style="display: flex; justify-content: center; padding: 18px 0 16px"><a href="../" target="_blank" rel="noopener" aria-label="TD Media Agency"><img src="../assets/ddf30c7ab5f7bdc74a23f3a05e4e49ed.webp" alt="TD Media Agency" style="display: block; height: 30px; width: auto"></a></div>
+<section id="book" style="padding: 0 0 28px">
+<div class="{{ bkCls }}">
+<aside class="bkp">
+<img class="bkav" src="../assets/8c938a0c540e21e59015e729402c191f.jpg" alt="Tudor Dumitru">
+<div class="bkhost">Tudor Dumitru · TD Media</div>
+<h3 class="bkt">Free growth call</h3>
+<ul class="bkmeta">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>30 min</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="M16 10.5l5-3v9l-5-3"/></svg><span>Video call · Google Meet</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg><span>Free, no obligation</span></li>
+<sc-if value="{{ bkHasPick }}" hint-placeholder-val="{{ false }}"><li class="bkpk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>{{ bkPicked }}</span></li></sc-if>
+<sc-if value="{{ bkHasPick }}" hint-placeholder-val="{{ false }}"><li class="bkpk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>{{ bkTzNow }}</span></li></sc-if>
+</ul>
+<p class="bkdesc">We look at your ads, website and follow-up, show you where leads are lost and give you a clear plan, whether we work together or not.</p>
+<div class="bksteps"><div class="bkk">On the call</div><div class="bkst"><i>1</i><div><b>We look at your numbers</b>Ad accounts, website and how enquiries are followed up.</div></div><div class="bkst"><i>2</i><div><b>We find the gaps</b>Where leads, bookings and budget are being lost.</div></div><div class="bkst"><i>3</i><div><b>You leave with a plan</b>Clear next steps, whether you work with us or not.</div></div></div>
+</aside>
+<div class="bkm">
+<sc-if value="{{ bkPicker }}" hint-placeholder-val="{{ true }}">
+<div class="bkh">Select a Date &amp; Time</div>
+<div class="bkg">
+<div class="bkcal">
+<div class="bkmon"><button class="{{ bkPrevCls }}" onClick="{{ bkPrev }}" aria-label="Previous month"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><span>{{ bkMonth }}</span><button class="{{ bkNextCls }}" onClick="{{ bkNext }}" aria-label="Next month"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+<div class="bkwd"><sc-for list="{{ bkWd }}" as="w" hint-placeholder-count="7"><span>{{ w.w }}</span></sc-for></div>
+<div class="bkds"><sc-for list="{{ bkDays }}" as="d" hint-placeholder-count="35"><button class="{{ d.cls }}" onClick="{{ d.pick }}" aria-label="{{ d.aria }}">{{ d.label }}</button></sc-for></div>
+<sc-if value="{{ bkLoading }}" hint-placeholder-val="{{ false }}"><div class="bkno">Loading open times…</div></sc-if>
+<sc-if value="{{ bkEmpty }}" hint-placeholder-val="{{ false }}"><div class="bkno">No open times this month.<button onClick="{{ bkNext }}">View next month →</button></div></sc-if>
+<div class="bktz"><label>Time zone</label><select aria-label="Time zone" onChange="{{ bkSetTz }}"><sc-for list="{{ bkTzOpts }}" as="z" hint-placeholder-count="11"><option value="{{ z.v }}" selected="{{ z.sel }}">{{ z.label }}</option></sc-for></select></div>
+</div>
+<div class="bkti">
+<div class="bkth"><button class="bkbk" onClick="{{ bkToCal }}" aria-label="Back to calendar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><span>{{ bkDayLabel }}</span></div>
+<div class="bktzm"><svg width="13" height="13" style="vertical-align: -2px; margin-right: 4px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>{{ bkTzNow }}</div>
+<div class="bkls"><sc-for list="{{ bkSlots }}" as="s" hint-placeholder-count="10"><div class="{{ s.cls }}"><button class="bks" onClick="{{ s.pick }}">{{ s.t }}</button><button class="bkn" onClick="{{ s.next }}">Next</button></div></sc-for></div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ bkForm }}" hint-placeholder-val="{{ false }}">
+<div class="bkfh"><button class="bkbk" onClick="{{ bkBack }}" aria-label="Back to times"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><div class="bkh">Enter details</div></div>
+<div class="bkfp">{{ bkPicked }}</div>
+<div class="bkfm">
+<div><label>Full name</label><input class="fin" style="display: block; width: 100%; box-sizing: border-box; height: 50px; min-height: 50px; max-height: 50px; margin: 0; padding: 0 16px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.16); background: rgba(255,255,255,0.06); color: #FFFFFF; font-family: Montserrat, sans-serif; font-size: 15px; line-height: 50px; outline: none; -webkit-appearance: none; appearance: none" type="text" autocomplete="name" placeholder="Full name" aria-label="Full name" value="{{ bkName }}" onInput="{{ bkSetName }}"></div>
+<div><label>Email</label><input class="fin" style="display: block; width: 100%; box-sizing: border-box; height: 50px; min-height: 50px; max-height: 50px; margin: 0; padding: 0 16px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.16); background: rgba(255,255,255,0.06); color: #FFFFFF; font-family: Montserrat, sans-serif; font-size: 15px; line-height: 50px; outline: none; -webkit-appearance: none; appearance: none" type="email" autocomplete="email" placeholder="name@clinic.com" aria-label="Email" value="{{ bkEmail }}" onInput="{{ bkSetEmail }}"></div>
+<div><label>Phone number</label><div class="phw"><select class="fin fcc" style="display: block; box-sizing: border-box; height: 50px; min-height: 50px; max-height: 50px; margin: 0; border-radius: 14px; border: 1px solid rgba(255,255,255,0.16); background-color: rgba(255,255,255,0.06); color: #FFFFFF; font-family: Montserrat, sans-serif; font-size: 15px; outline: none; -webkit-appearance: none; appearance: none" aria-label="Country code" autocomplete="tel-country-code" onChange="{{ bkSetCC }}"><sc-for list="{{ bkCcOpts }}" as="c" hint-placeholder-count="38"><option value="{{ c.iso }}" selected="{{ c.sel }}">{{ c.label }}</option></sc-for></select><input class="fin" style="display: block; width: 100%; box-sizing: border-box; height: 50px; min-height: 50px; max-height: 50px; margin: 0; padding: 0 16px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.16); background: rgba(255,255,255,0.06); color: #FFFFFF; font-family: Montserrat, sans-serif; font-size: 15px; line-height: 50px; outline: none; -webkit-appearance: none; appearance: none" type="tel" autocomplete="tel" placeholder="Phone number" aria-label="Phone" value="{{ bkPhone }}" onInput="{{ bkSetPhone }}"></div></div>
+</div>
+<div style="margin-top: 12px; font-size: 12px; color: #7D8498; max-width: 460px">By booking you agree to be contacted by TD Media about this call. See our <a href="../privacy-policy/" style="color: #B9C0CF; text-decoration: underline">Privacy Policy</a>.</div>
+<sc-if value="{{ bkMsgOn }}" hint-placeholder-val="{{ false }}"><div class="bkmsg">{{ bkMsg }}</div></sc-if>
+<button class="{{ bkGoCls }}" onClick="{{ bkSubmit }}">{{ bkGoLabel }}</button>
+</sc-if>
+<sc-if value="{{ bkDone }}" hint-placeholder-val="{{ false }}">
+<div class="bkok">
+<div style="width: 84px; height: 84px; border-radius: 50%; background: #00E5FF; color: #000000; display: flex; align-items: center; justify-content: center; animation: pop .5s cubic-bezier(.2,.8,.2,1)"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
+<div style="margin-top: 22px; font-family: Montserrat, sans-serif; font-size: 30px; font-weight: 800; letter-spacing: -0.02em">You're booked.</div>
+<div style="margin-top: 6px; font-size: 16px; color: #D6DAE4">{{ bkPicked }}</div>
+<div style="margin-top: 4px; font-size: 14px; color: #8C93A6">A calendar invite and video link are on their way to your email.</div>
+<button class="glass btn" onClick="{{ bkReset }}" style="margin-top: 24px; min-height: 48px; padding: 0 22px; border-radius: 999px; color: #FFFFFF; font-weight: 600; cursor: pointer">Pick another time</button>
+</div>
+</sc-if>
+</div>
+
+</div>
+</section>
+</div></div>
+</template>
+<script src="../js/preact.min.js"></script>
+<script src="../js/dc.js"></script>
+<script src="../js/booking.js"></script>
+
+<script>
+class Component extends DCLogic {
+  _bkFake(y, m) {
+    this._bkF = this._bkF || {}; const k = y + '-' + m; if (this._bkF[k]) return this._bkF[k];
+    const out = {}, now = new Date(), dim = new Date(y, m + 1, 0).getDate(), pad = (n) => (n < 10 ? '0' : '') + n;
+    for (let d = 1; d <= dim; d++) {
+      const dt = new Date(y, m, d, 23, 59), wd = dt.getDay(); if (wd === 0 || wd === 6 || dt < now) continue;
+      const list = []; for (let h = 8; h <= 17; h++) for (const mm of [0, 30]) { if (h === 8 && mm === 0) continue; if (h === 17 && mm === 30) continue; if ((d * 7 + h * 3 + mm) % 5 === 0) continue; list.push(y + '-' + pad(m + 1) + '-' + pad(d) + 'T' + pad(h) + ':' + pad(mm) + ':00+02:00'); }
+      if (list.length) out[y + '-' + pad(m + 1) + '-' + pad(d)] = list;
+    }
+    return (this._bkF[k] = out);
+  }
+  _bkData(y, m) { try { if (window.TDB && TDB.days) return TDB.days(this, y, m); } catch (e) {} return this._bkFake(y, m); }
+  _bkTzList(cur) {
+    const Z = [['Europe/London', 'London'], ['Europe/Bucharest', 'Bucharest'], ['Europe/Amsterdam', 'Amsterdam'], ['Europe/Paris', 'Paris'], ['Europe/Madrid', 'Madrid'], ['Europe/Berlin', 'Berlin'], ['Europe/Zurich', 'Zurich'], ['Europe/Tallinn', 'Tallinn'], ['Asia/Dubai', 'Dubai'], ['Asia/Singapore', 'Singapore'], ['America/New_York', 'New York']];
+    if (!Z.some((z) => z[0] === cur)) Z.unshift([cur, String(cur).split('/').pop().replace(/_/g, ' ')]);
+    return Z;
+  }
+  _bkVals() {
+    const st = this.state, BKLOC = 'en-GB', pad = (n) => (n < 10 ? '0' : '') + n;
+    const now = new Date(), y = st.bkY != null ? st.bkY : now.getFullYear(), m = st.bkM != null ? st.bkM : now.getMonth();
+    let tz = st.bkTz; if (!tz) { try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'Europe/Bucharest'; } catch (e) { tz = 'Europe/Bucharest'; } }
+    const view = st.bkView || 'cal';
+    const raw = this._bkData(y, m), loading = raw == null, data = raw || {};
+    const localDay = (iso) => { try { return new Date(iso).toLocaleDateString('en-CA', { timeZone: tz }); } catch (e) { return iso.slice(0, 10); } };
+    const hm = (iso) => { try { return new Date(iso).toLocaleTimeString('en-GB', { timeZone: tz, hour: '2-digit', minute: '2-digit', hour12: false }); } catch (e) { return iso.slice(11, 16); } };
+    const byDay = {}, minT = Date.now() + 60 * 60000; Object.keys(data).forEach((k) => (data[k] || []).forEach((iso) => { if (new Date(iso).getTime() < minT) return; const ld = localDay(iso); (byDay[ld] = byDay[ld] || []).push(iso); }));
+    Object.keys(byDay).forEach((k) => byDay[k].sort());
+    const BKMAXWD = 5; let mx = new Date(now.getFullYear(), now.getMonth(), now.getDate()), wdc = 0; while (wdc < BKMAXWD) { mx.setDate(mx.getDate() + 1); if (mx.getDay() !== 0 && mx.getDay() !== 6) wdc++; }
+    const maxKey = mx.getFullYear() + '-' + pad(mx.getMonth() + 1) + '-' + pad(mx.getDate()), canNext = new Date(y, m + 1, 1) <= mx;
+    const mk = y + '-' + pad(m + 1), avail = Object.keys(byDay).filter((k) => k.slice(0, 7) === mk && k <= maxKey && byDay[k].length).sort();
+    let desk = true; try { desk = window.matchMedia('(min-width: 901px)').matches; } catch (e) {}
+    const day = st.bkDay || (desk && !st.bkTouched ? (avail[0] || null) : null);
+    const todayKey = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate());
+    const first = new Date(y, m, 1), lead = (first.getDay() + 6) % 7, dim = new Date(y, m + 1, 0).getDate();
+    const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+    const fmtDay = (k, opt) => { const p = k.split('-').map(Number); return cap(new Date(p[0], p[1] - 1, p[2]).toLocaleDateString(BKLOC, opt)); };
+    const bkDays = [];
+    for (let i = 0; i < lead; i++) bkDays.push({ label: '', cls: 'bkd ph', aria: '', pick: () => {} });
+    for (let d = 1; d <= dim; d++) {
+      const k = mk + '-' + pad(d), av = avail.indexOf(k) >= 0;
+      bkDays.push({ label: String(d), aria: fmtDay(k, { weekday: 'long', day: 'numeric', month: 'long' }) + (av ? '' : ' –'),
+        cls: 'bkd' + (av ? ' av' : '') + (k === day ? ' sel' : '') + (k === todayKey ? ' td' : ''),
+        pick: av ? () => this.setState({ bkDay: k, bkIso: null, bkView: 'times', bkTouched: true, bkMsg: '' }) : () => {} });
+    }
+    const wd = []; for (let i = 0; i < 7; i++) wd.push({ w: new Date(2024, 0, 1 + i).toLocaleDateString(BKLOC, { weekday: 'short' }).replace('.', '').toUpperCase().slice(0, 3) });
+    const slots = (day && byDay[day]) || [];
+    const bkSlots = slots.map((iso) => ({ t: hm(iso), cls: 'bksl' + (st.bkIso === iso ? ' on' : ''),
+      pick: () => this.setState({ bkIso: st.bkIso === iso ? null : iso, bkDay: day, bkTouched: true, bkMsg: '' }),
+      next: () => this.setState({ bkIso: iso, bkDay: day, bkView: 'form', bkMsg: '' }) }));
+    const canPrev = y > now.getFullYear() || m > now.getMonth();
+    const goMonth = (dy) => { let mm = m + dy, yy = y; if (mm < 0) { mm = 11; yy--; } if (mm > 11) { mm = 0; yy++; } this.setState({ bkY: yy, bkM: mm, bkDay: null, bkIso: null, bkView: 'cal', bkTouched: false }); };
+    let tzNow = ''; const tzOpts = this._bkTzList(tz).map((z) => { let t = ''; try { t = now.toLocaleTimeString('en-GB', { timeZone: z[0], hour: '2-digit', minute: '2-digit', hour12: false }); } catch (e) {} if (z[0] === tz) tzNow = z[1] + ' (' + t + ')'; return { v: z[0], label: z[1] + ' (' + t + ')', sel: z[0] === tz }; });
+    let picked = '';
+    if (st.bkIso) { const e = new Date(new Date(st.bkIso).getTime() + 30 * 60000).toISOString(); picked = hm(st.bkIso) + ' – ' + hm(e) + ', ' + fmtDay(localDay(st.bkIso), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }); }
+    const name = st.fname || '', email = st.femail || '', phone = st.fphone || '';
+    const ok = name.trim().length > 1 && /\S+@\S+\.\S+/.test(email) && phone.replace(/\D/g, '').length >= 7;
+    const submit = () => {
+      if (st.bkBusy || !st.bkIso) return;
+      if (!ok) { this.setState({ bkMsg: 'Please add your name, email and phone number.' }); return; }
+      const full = this._ccPhone(phone, st.fcc), iso = st.bkIso, done = () => this.setState({ bkBusy: false, bkView: 'done', bkMsg: '' });
+      this.setState({ bkBusy: true, bkMsg: '' });
+      if (!(window.TDB && TDB.submit)) { setTimeout(done, 600); return; }
+      TDB.submit({ name: name.trim(), email: email.trim(), phone: full, iso, y, m }).then((j) => {
+        if (j && j.ok) done();
+        else if (j && j.error === 'slot_taken') this.setState({ bkBusy: false, bkIso: null, bkView: 'times', bkMsg: 'That time was just taken. Please pick another one.' });
+        else this.setState({ bkBusy: false, bkMsg: 'We could not book the call. Please try again or message us on WhatsApp: +44 7427 583601.' });
+      });
+    };
+    const cls = 'glass bkc' + (day ? ' hd' : '') + (view === 'times' && day ? ' vt' : '');
+    return {
+      bkCls: cls, bkPicker: view === 'cal' || view === 'times', bkForm: view === 'form', bkDone: view === 'done',
+      bkMonth: cap(first.toLocaleDateString(BKLOC, { month: 'long', year: 'numeric' })), bkWd: wd, bkDays,
+      bkPrevCls: 'bknav' + (canPrev ? '' : ' off'), bkPrev: () => { if (canPrev) goMonth(-1); }, bkNext: () => { if (canNext) goMonth(1); },
+      bkNextCls: 'bknav' + (canNext ? '' : ' off'),
+      bkLoading: loading, bkEmpty: !loading && avail.length === 0 && canNext,
+      bkDayLabel: day ? fmtDay(day, { weekday: 'long', day: 'numeric', month: 'long' }) : '',
+      bkSlots, bkToCal: () => this.setState({ bkView: 'cal', bkIso: null }), bkBack: () => this.setState({ bkView: 'times', bkMsg: '' }),
+      bkTzOpts: tzOpts, bkTzNow: tzNow, bkSetTz: (e) => this.setState({ bkTz: e.target.value, bkIso: null }),
+      bkHasPick: !!st.bkIso, bkPicked: picked,
+      bkName: name, bkEmail: email, bkPhone: phone,
+      bkSetName: (e) => this.setState({ fname: e.target.value, bkMsg: '' }), bkSetEmail: (e) => this.setState({ femail: e.target.value, bkMsg: '' }),
+      bkSetPhone: (e) => { const v = e.target.value; this.setState({ fphone: v, fcc: this._ccFromTyped(v, st.fcc), bkMsg: '' }); },
+      bkCcOpts: this._ccOptions(st.fcc), bkSetCC: (e) => this.setState({ fcc: e.target.value }),
+      bkGoCls: 'bkgo' + (ok ? '' : ' off') + (st.bkBusy ? ' busy' : ''), bkSubmit: submit,
+      bkGoLabel: st.bkBusy ? 'Booking your call…' : 'Schedule call',
+      bkMsgOn: !!st.bkMsg, bkMsg: st.bkMsg || '',
+      bkReset: () => this.setState({ bkView: 'cal', bkIso: null, bkDay: null, bkTouched: false })
+    };
+  }
+
+  _ccList() { return [['RO',40],['GB',44],['IE',353],['NL',31],['ES',34],['FR',33],['DE',49],['AT',43],['CH',41],['BE',32],['IT',39],['PT',351],['EE',372],['LT',370],['LV',371],['PL',48],['CZ',420],['HU',36],['BG',359],['GR',30],['MD',373],['UA',380],['SE',46],['DK',45],['NO',47],['FI',358],['AE',971],['SA',966],['QA',974],['SG',65],['TH',66],['MY',60],['ID',62],['PH',63],['VN',84],['US',1],['CA',1],['AU',61]]; }
+  _ccDetect() {
+    const L = this._ccList(), ok = (c) => L.some((x) => x[0] === c);
+    const TZ = { 'Europe/Bucharest':'RO','Europe/London':'GB','Europe/Dublin':'IE','Europe/Amsterdam':'NL','Europe/Madrid':'ES','Atlantic/Canary':'ES','Europe/Paris':'FR','Europe/Berlin':'DE','Europe/Vienna':'AT','Europe/Zurich':'CH','Europe/Brussels':'BE','Europe/Rome':'IT','Europe/Lisbon':'PT','Europe/Tallinn':'EE','Europe/Vilnius':'LT','Europe/Riga':'LV','Europe/Warsaw':'PL','Europe/Prague':'CZ','Europe/Budapest':'HU','Europe/Sofia':'BG','Europe/Athens':'GR','Europe/Chisinau':'MD','Europe/Kiev':'UA','Europe/Kyiv':'UA','Europe/Stockholm':'SE','Europe/Copenhagen':'DK','Europe/Oslo':'NO','Europe/Helsinki':'FI','Asia/Dubai':'AE','Asia/Riyadh':'SA','Asia/Qatar':'QA','Asia/Singapore':'SG','Asia/Bangkok':'TH','Asia/Kuala_Lumpur':'MY','Asia/Jakarta':'ID','Asia/Manila':'PH','Asia/Ho_Chi_Minh':'VN','Asia/Saigon':'VN','America/Toronto':'CA','America/Vancouver':'CA' };
+    try { const z = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; if (TZ[z]) return TZ[z]; if (/^America\//.test(z)) return 'US'; if (/^Australia\//.test(z)) return 'AU'; } catch (e) {}
+    try { const m = (navigator.language || '').match(/-([A-Za-z]{2})$/); if (m && ok(m[1].toUpperCase())) return m[1].toUpperCase(); } catch (e) {}
+    try { if (document.documentElement.lang === 'ro') return 'RO'; } catch (e) {}
+    return 'GB';
+  }
+  _ccDial(c) { const x = this._ccList().find((y) => y[0] === c); return x ? x[1] : 40; }
+  _ccOptions(cur) { return this._ccList().map((x) => ({ iso: x[0], sel: x[0] === cur, label: String.fromCodePoint(...[...x[0]].map((ch) => 127397 + ch.charCodeAt(0))) + ' +' + x[1] })); }
+  _ccPhone(v, cc) {
+    const s = String(v || '').trim();
+    if (/^(\+|00)/.test(s)) return '+' + s.replace(/^00/, '').replace(/\D/g, '');
+    return '+' + this._ccDial(cc) + s.replace(/\D/g, '').replace(/^0+/, '');
+  }
+  _ccFromTyped(v, cur) {
+    const s = String(v || '').trim(); if (!/^(\+|00)/.test(s)) return cur;
+    const d = s.replace(/^00/, '').replace(/\D/g, ''); let best = null;
+    this._ccList().forEach((x) => { const k = String(x[1]); if (d.startsWith(k) && (!best || k.length > String(best[1]).length)) best = x; });
+    if (!best) return cur; if (best[1] === this._ccDial(cur)) return cur; return best[0];
+  }
+
+  constructor(p) {
+    super(p); const n = new Date();
+    this.state = { aud: 'biz', y: n.getFullYear(), m: n.getMonth(), day: null, slot: null, booked: false, fname: '', femail: '', fphone: '', fcc: this._ccDetect(), faq: 0, now: Date.now() };
+  }
+  componentDidMount() { this.tm = setInterval(() => this.setState({ now: Date.now() }), 30000); try { const q = new URLSearchParams(window.location.search), n = q.get('name') || q.get('full_name') || [q.get('first_name'), q.get('last_name')].filter(Boolean).join(' '), e = q.get('email'), ph = q.get('phone') || q.get('phone_number'); const up = {}; if (n) up.fname = n; if (e) up.femail = e; if (ph) { up.fphone = ph; up.fcc = this._ccFromTyped(ph, this.state.fcc); } if (Object.keys(up).length) this.setState(up); } catch (err) {} }
+  componentWillUnmount() { clearInterval(this.tm); }
+  _rv0() {
+    const st = this.state, MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const first = new Date(st.y, st.m, 1), lead = (first.getDay() + 6) % 7, dim = new Date(st.y, st.m + 1, 0).getDate();
+    const days = [];
+    for (let i = 0; i < lead; i++) days.push({ label: '', cls: 'dbtn', aria: 'empty', pick: () => {} });
+    for (let d = 1; d <= dim; d++) {
+      const dt = new Date(st.y, st.m, d), wd = dt.getDay(), key = st.y + '-' + st.m + '-' + d;
+      const av = dt > today && wd !== 0 && wd !== 6;
+      days.push({ label: String(d), aria: d + ' ' + MONTHS[st.m] + (av ? ', available' : ''),
+        cls: 'dbtn' + (av ? ' dav' : '') + (st.day === key ? ' dsel' : ''),
+        pick: av ? () => this.setState({ day: key, slot: null }) : () => {} });
+    }
+    const T = ['09:30', '10:30', '11:30', '13:00', '14:00', '15:30', '16:30', '17:30'];
+    const slots = T.map((t) => ({ t, cls: 'sbtn' + (st.slot === t ? ' ssel' : ''), pick: () => this.setState({ slot: t }) }));
+    let dayLabel = 'Select a day', sumDay = '';
+    if (st.day) { const p = st.day.split('-').map(Number); const dt = new Date(p[0], p[1], p[2]); sumDay = dt.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }); dayLabel = sumDay; }
+    const summary = st.day ? (st.slot ? sumDay + ' · ' + st.slot + ' (EET)' : sumDay + ' · pick a time') : 'No time selected yet';
+    const FQ = [
+      ['Is the call really free?', 'Yes. It is a 30-minute call with no obligation. You leave with clear next steps either way.'],
+      ['What should I prepare?', 'If you can, give us view access to your ad accounts and tell us your monthly budget and the services you want to grow.'],
+      ['Who will I talk to?', 'Someone from the team who actually runs accounts, usually Tudor, our founder.'],
+      ['Do you only work with clinics?', 'Clinics are our specialty, but we also run ads, websites and CRM for e-commerce brands and local businesses.'],
+      ['Which countries do you work in?', 'The United Kingdom, Romania, the Netherlands, Estonia and the United Arab Emirates, with calls in English or Romanian.']
+    ];
+    const faqs = FQ.map((f, i) => ({ q: f[0], a: f[1], open: st.faq === i, closed: st.faq !== i, toggle: () => this.setState({ faq: st.faq === i ? -1 : i }) }));
+    const fmt = (tz) => { try { return new Date(st.now).toLocaleTimeString('en-GB', { timeZone: tz, hour: '2-digit', minute: '2-digit' }); } catch (e) { return ''; } };
+    const canMovePrev = st.y > today.getFullYear() || st.m > today.getMonth();
+    return {
+      fHasSlot: !!(st.day && st.slot), fName: st.fname, fEmail: st.femail, fPhone: st.fphone,
+      fSetName: (e) => this.setState({ fname: e.target.value }), fSetEmail: (e) => this.setState({ femail: e.target.value }), fSetPhone: (e) => { const v = e.target.value; this.setState({ fphone: v, fcc: this._ccFromTyped(v, st.fcc) }); }, fCcOpts: this._ccOptions(st.fcc), fSetCC: (e) => this.setState({ fcc: e.target.value }),
+      days, slots, faqs, dayLabel, summary,
+      monthLabel: MONTHS[st.m] + ' ' + st.y,
+      hasDay: !!st.day, noDay: !st.day,
+      canBook: !!(st.day && st.slot && st.fname.trim().length > 1 && /\S+@\S+\.\S+/.test(st.femail) && st.fphone.replace(/\D/g, '').length >= 7), cantBook: !!!(st.day && st.slot && st.fname.trim().length > 1 && /\S+@\S+\.\S+/.test(st.femail) && st.fphone.replace(/\D/g, '').length >= 7),
+      booked: st.booked, notBooked: !st.booked,
+      book: () => this.setState({ booked: true }),
+      reset: () => this.setState({ booked: false, slot: null }),
+      prevMonth: () => { if (!canMovePrev) return; const m = st.m === 0 ? 11 : st.m - 1, y = st.m === 0 ? st.y - 1 : st.y; this.setState({ m, y, day: null, slot: null }); },
+      nextMonth: () => { const m = st.m === 11 ? 0 : st.m + 1, y = st.m === 11 ? st.y + 1 : st.y; this.setState({ m, y, day: null, slot: null }); },
+      timeLon: fmt('Europe/London'), timeAms: fmt('Europe/Amsterdam'), timeBuc: fmt('Europe/Bucharest'), timeBcn: fmt('Europe/Madrid'),
+      menuOpen: !!st.menu, menuClosed: !st.menu,
+      toggleMenu: () => this.setState({ menu: !st.menu }), closeMenu: () => this.setState({ menu: false }),
+      isClinics: st.aud === 'clinics', isBiz: st.aud === 'biz',
+      showClinics: () => this.setState({ aud: 'clinics' }), showBiz: () => this.setState({ aud: 'biz' })
+    };
+  }
+
+  renderVals() { const v = Object.assign(this._rv0() || {}, this._bkVals()); let s = this.state.ck; if (s === undefined) { try { s = !window.localStorage.getItem('td_consent'); } catch (e) { s = true; } } const keep = (x) => { try { window.localStorage.setItem('td_consent', x); } catch (e) {} this.setState({ ck: false }); }; v.ckShow = !!s; v.ckAccept = () => keep('all'); v.ckNecessary = () => keep('necessary'); return v; }
+}
+DC.mount(Component);
+</script>
+</body>
+</html>
