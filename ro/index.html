@@ -602,6 +602,7 @@ button{font:inherit;cursor:pointer}
 
 
 
+
 <div class="fdock"><span class="langsw" role="group" aria-label="Language"><a href="../" hreflang="en">EN</a><a href="./" class="on" aria-current="true" hreflang="ro">RO</a></span></div>
 <footer style="position: relative; max-width: 1240px; margin: 0 auto; padding: 48px 24px 48px; font-size: 14px; color: #B9C0CF">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 32px">
@@ -650,7 +651,7 @@ class Component extends DCLogic {
     const raw = this._bkData(y, m), loading = raw == null, data = raw || {};
     const localDay = (iso) => { try { return new Date(iso).toLocaleDateString('en-CA', { timeZone: tz }); } catch (e) { return iso.slice(0, 10); } };
     const hm = (iso) => { try { return new Date(iso).toLocaleTimeString('en-GB', { timeZone: tz, hour: '2-digit', minute: '2-digit', hour12: false }); } catch (e) { return iso.slice(11, 16); } };
-    const byDay = {}; Object.keys(data).forEach((k) => (data[k] || []).forEach((iso) => { const ld = localDay(iso); (byDay[ld] = byDay[ld] || []).push(iso); }));
+    const byDay = {}, minT = Date.now() + 60 * 60000; Object.keys(data).forEach((k) => (data[k] || []).forEach((iso) => { if (new Date(iso).getTime() < minT) return; const ld = localDay(iso); (byDay[ld] = byDay[ld] || []).push(iso); }));
     Object.keys(byDay).forEach((k) => byDay[k].sort());
     const mk = y + '-' + pad(m + 1), avail = Object.keys(byDay).filter((k) => k.slice(0, 7) === mk && byDay[k].length).sort();
     let desk = true; try { desk = window.matchMedia('(min-width: 901px)').matches; } catch (e) {}
