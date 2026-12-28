@@ -611,6 +611,7 @@ button{font:inherit;cursor:pointer}
 
 
 
+
 <div class="fdock"><span class="langsw" role="group" aria-label="Language"><a href="./" class="on" aria-current="true" hreflang="en">EN</a><a href="ro/" hreflang="ro">RO</a></span></div>
 <footer style="position: relative; max-width: 1240px; margin: 0 auto; padding: 48px 24px 48px; font-size: 14px; color: #B9C0CF">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 32px">
@@ -770,7 +771,7 @@ class Component extends DCLogic {
       cases, active: CASES[id], services,
       pcards, pkNext: () => this.setState({ pk: (pki + 1) % pkN, pkhold: true }), pkPrev: () => this.setState({ pk: (pki + pkN - 1) % pkN, pkhold: true }), pkPause: () => this.setState({ pkhover: true }), pkResume: () => this.setState({ pkhover: false }),
       trowCls: 'trow' + (this.state.aud === 'biz' ? ' bizv' : '') + (this.state.revAll ? ' tall' : ''), revLabel: this.state.revAll ? 'Show fewer reviews' : 'See more reviews', toggleRev: () => this.setState({ revAll: !this.state.revAll }),
-      t0: pos(0), t1: pos(1), t2: pos(2), t3: pos(3), t4: pos(4), t5: pos(5), t6: pos(6), t7: pos(7), t8: pos(8), t9: pos(9),
+      t0: pos(9), t1: pos(1), t2: pos(2), t3: pos(3), t4: pos(4), t5: pos(5), t6: pos(6), t7: pos(7), t8: pos(8), t9: pos(0),
       counter: (t + 1) + ' / ' + N,
       next: () => this.setState({ t: (t + 1) % N }),
       prev: () => this.setState({ t: (t + N - 1) % N }),
