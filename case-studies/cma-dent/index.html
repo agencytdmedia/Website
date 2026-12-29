@@ -153,7 +153,7 @@ button{font:inherit;cursor:pointer}
 </div>
 </div>
 </section></div>
-<a href="../clinica-promed/" class="nextc"><span><span style="display: block; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: rgb(0, 229, 255);">NEXT CASE</span><span style="display: block; margin-top: 6px; font-family: Montserrat, sans-serif; font-size: clamp(22px, 2.4vw, 30px); font-weight: 800;">Clinica Promed</span></span><span style="font-size: 26px;">→</span></a>
+<a href="../clinica-promed/" class="nextc"><span><span style="display: block; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: rgb(0, 229, 255);">NEXT CASE</span><span style="display: block; margin-top: 6px; font-family: Montserrat, sans-serif; font-size: clamp(22px, 2.4vw, 30px); font-weight: 800;">Promed Medical Clinic</span></span><span style="font-size: 26px;">→</span></a>
 </main>
 
 <section style="padding: 120px 0px 0px;">
@@ -173,6 +173,7 @@ button{font:inherit;cursor:pointer}
 <span>Meta Ads</span><span style="color: rgba(0, 229, 255, 0.4);">✦</span><span>Google Ads</span><span style="color: rgba(0, 229, 255, 0.4);">✦</span><span>TikTok Ads</span><span style="color: rgba(0, 229, 255, 0.4);">✦</span><span>Funnels</span><span style="color: rgba(0, 229, 255, 0.4);">✦</span><span>CRM &amp; Automation</span><span style="color: rgba(0, 229, 255, 0.4);">✦</span><span>Meta Ads</span><span style="color: rgba(0, 229, 255, 0.4);">✦</span><span>Google Ads</span><span style="color: rgba(0, 229, 255, 0.4);">✦</span><span>TikTok Ads</span><span style="color: rgba(0, 229, 255, 0.4);">✦</span><span>Funnels</span><span style="color: rgba(0, 229, 255, 0.4);">✦</span><span>CRM &amp; Automation</span><span style="color: rgba(0, 229, 255, 0.4);">✦</span><span>Meta Ads</span><span style="color: rgba(0, 229, 255, 0.4);">✦</span><span>Google Ads</span><span style="color: rgba(0, 229, 255, 0.4);">✦</span><span>TikTok Ads</span><span style="color: rgba(0, 229, 255, 0.4);">✦</span><span>Funnels</span><span style="color: rgba(0, 229, 255, 0.4);">✦</span><span>CRM &amp; Automation</span><span style="color: rgba(0, 229, 255, 0.4);">✦</span>
 </div>
 </div>
+
 
 
 
@@ -295,7 +296,7 @@ button{font:inherit;cursor:pointer}
 </div>
 </div>
 </section></div>
-<a href="../clinica-promed/" class="nextc"><span><span style="display: block; font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #00E5FF">NEXT CASE</span><span style="display: block; margin-top: 6px; font-family: Montserrat, sans-serif; font-size: clamp(22px, 2.4vw, 30px); font-weight: 800">Clinica Promed</span></span><span style="font-size: 26px">→</span></a>
+<a href="../clinica-promed/" class="nextc"><span><span style="display: block; font-size: 12px; font-weight: 700; letter-spacing: .14em; color: #00E5FF">NEXT CASE</span><span style="display: block; margin-top: 6px; font-family: Montserrat, sans-serif; font-size: clamp(22px, 2.4vw, 30px); font-weight: 800">Promed Medical Clinic</span></span><span style="font-size: 26px">→</span></a>
 </main>
 
 <section style="padding: 120px 0 0">
@@ -330,6 +331,7 @@ button{font:inherit;cursor:pointer}
 
 
 <sc-if value="{{ ckShow }}" hint-placeholder-val="{{ false }}"><div class="glass ckb" role="dialog" aria-label="Cookie consent"><div class="ckt">We use cookies</div><p>We use necessary cookies to run this site and, with your consent, analytics and marketing cookies (Google Analytics, Google Ads and Meta Pixel) to measure and improve our ads. <a href="../../cookie-policy/">Cookie Policy</a></p><div class="ckbtns"><button onClick="{{ ckNecessary }}">Necessary only</button><button class="ckok" onClick="{{ ckAccept }}">Accept all</button></div></div></sc-if>
+
 
 
 
@@ -396,7 +398,7 @@ class Component extends DCLogic {
 
     const TV = {};
     ['cma', 'pro', 'sid', 'har'].forEach((k) => { const cur = (st.tabs || {})[k] || 'story'; ['story', 'proof', 'nums'].forEach((tk) => { TV[k + '_' + tk] = cur === tk; TV[k + 'T_' + tk] = 'cst' + (cur === tk ? ' cston' : ''); TV[k + 'Go_' + tk] = () => this.setState({ tabs: Object.assign({}, this.state.tabs, { [k]: tk }) }); }); });
-    const CS = [["cma", "01", "CMA DENT", "18.7×", "ROAS in the first month", "Implantology · Cluj"], ["promed", "02", "Clinica Promed", "421", "conversions in 28 days", "Multi-specialty · Brașov"], ["sid", "03", "Sid Medical", "200+", "patient sign-ups / month", "Family medicine · Cluj"], ["harsan", "04", "Dr. Hărșan", "20.4×", "blended ROAS on treatments", "Implant dentistry"], ["barking", "05", "Dental & Medical", "300+", "campaigns in 5 languages", "Dental · London"]];
+    const CS = [["cma", "01", "CMA DENT", "18.7×", "ROAS in the first month", "Implantology · Cluj"], ["promed", "02", "Promed Medical Clinic", "421", "conversions in 28 days", "Multi-specialty · Brașov"], ["sid", "03", "Sid Medical", "200+", "patient sign-ups / month", "Family medicine · Cluj"], ["harsan", "04", "Dr. Hărșan", "20.4×", "blended ROAS on treatments", "Implant dentistry"], ["barking", "05", "Dental & Medical", "300+", "campaigns in 5 languages", "Dental · London"]];
     const ci = Math.max(0, CS.findIndex((c) => c[0] === (st.cs || 'cma')));
     const go = (i) => this.setState({ cs: CS[(i + CS.length) % CS.length][0] });
     const cases = CS.map((c, i) => ({ num: c[1], name: c[2], metric: c[3], label: c[4], sub: c[5], sel: i === ci ? 'true' : 'false', cls: 'cpk' + (i === ci ? ' cpkon' : ''), pick: () => go(i) }));

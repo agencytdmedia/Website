@@ -419,7 +419,7 @@ class Component extends DCLogic {
 
     const TV = {};
     ['cma', 'pro', 'sid', 'har'].forEach((k) => { const cur = (st.tabs || {})[k] || 'story'; ['story', 'proof', 'nums'].forEach((tk) => { TV[k + '_' + tk] = cur === tk; TV[k + 'T_' + tk] = 'cst' + (cur === tk ? ' cston' : ''); TV[k + 'Go_' + tk] = () => this.setState({ tabs: Object.assign({}, this.state.tabs, { [k]: tk }) }); }); });
-    const CS = [["cma", "01", "CMA DENT", "18.7×", "ROAS in the first month", "Implantology · Cluj"], ["promed", "02", "Clinica Promed", "421", "conversions in 28 days", "Multi-specialty · Brașov"], ["sid", "03", "Sid Medical", "200+", "patient sign-ups / month", "Family medicine · Cluj"], ["harsan", "04", "Dr. Hărșan", "20.4×", "blended ROAS on treatments", "Implant dentistry"], ["barking", "05", "Dental & Medical", "300+", "campaigns in 5 languages", "Dental · London"]];
+    const CS = [["cma", "01", "CMA DENT", "18.7×", "ROAS in the first month", "Implantology · Cluj"], ["promed", "02", "Promed Medical Clinic", "421", "conversions in 28 days", "Multi-specialty · Brașov"], ["sid", "03", "Sid Medical", "200+", "patient sign-ups / month", "Family medicine · Cluj"], ["harsan", "04", "Dr. Hărșan", "20.4×", "blended ROAS on treatments", "Implant dentistry"], ["barking", "05", "Dental & Medical", "300+", "campaigns in 5 languages", "Dental · London"]];
     const ci = Math.max(0, CS.findIndex((c) => c[0] === (st.cs || 'cma')));
     const go = (i) => this.setState({ cs: CS[(i + CS.length) % CS.length][0] });
     const cases = CS.map((c, i) => ({ num: c[1], name: c[2], metric: c[3], label: c[4], sub: c[5], sel: i === ci ? 'true' : 'false', cls: 'cpk' + (i === ci ? ' cpkon' : ''), pick: () => go(i) }));
