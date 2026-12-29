@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /book/
 Disallow: /ro/book/
+Disallow: /old-website/
 
 Sitemap: https://tdmedia.io/sitemap.xml

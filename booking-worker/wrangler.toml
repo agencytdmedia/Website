@@ -1,0 +1,12 @@
+name = "tdmedia-booking"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+GHL_LOCATION_ID = "6iUjZTn2Jm3L7uVvbf8z"   # TD Media Agency
+GHL_CALENDAR_ID = "rKY4rZKhgeHGscYoi3cA"   # Tudor Dumitru - Founder & CEO
+ALLOWED_ORIGINS = "https://tdmedia.io,https://www.tdmedia.io"
+BOOKING_TAG = "website-booking"
+
+# The token is a SECRET, never put it here:
+#   npx wrangler secret put GHL_TOKEN
