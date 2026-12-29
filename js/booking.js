@@ -30,7 +30,7 @@
       })
         .then(function (r) { return r.json().catch(function () { return {}; }); })
         .then(function (j) {
-          if (j && j.ok) { try { if (window.gtag) gtag('event', 'generate_lead', { method: 'website_booking' }); if (window.fbq) fbq('track', 'Schedule'); } catch (e) {} }
+          if (j && j.ok) { try { (window.dataLayer = window.dataLayer || []).push({ event: 'booking_confirmed', booking_source: window.location.pathname.indexOf('/book') >= 0 ? 'book_page' : 'website', booking_time: f.iso }); if (window.gtag) gtag('event', 'generate_lead', { method: 'website_booking' }); if (window.fbq) fbq('track', 'Schedule'); } catch (e) {} }
           if (j && (j.ok || j.error === 'slot_taken')) load(f.y, f.m, true);
           return j || {};
         })
