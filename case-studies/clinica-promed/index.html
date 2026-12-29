@@ -2,6 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+(function () { var c = null; try { c = window.localStorage.getItem('td_consent'); } catch (e) {} var g = c === 'all' ? 'granted' : 'denied';
+  gtag('consent', 'default', { ad_storage: g, analytics_storage: g, ad_user_data: g, ad_personalization: g, functionality_storage: 'granted', security_storage: 'granted', wait_for_update: 500 }); })();
+window.tdConsent = function (v) { var g = v === 'all' ? 'granted' : 'denied'; gtag('consent', 'update', { ad_storage: g, analytics_storage: g, ad_user_data: g, ad_personalization: g }); window.dataLayer.push({ event: v === 'all' ? 'td_consent_granted' : 'td_consent_denied' }); };
+gtag('js', new Date());
+window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W5N889CF"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clinica Promed — Case study · TD Media</title>
 <link rel="icon" href="../../favicon.ico" sizes="any">
@@ -68,6 +78,7 @@ button{font:inherit;cursor:pointer}
 </style>
 </head>
 <body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W5N889CF" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div id="app"></div>
 <template id="dc-template">
 
@@ -245,7 +256,7 @@ class Component extends DCLogic {
     });
   }
 
-  renderVals() { const v = this._rv0() || {}; let s = this.state.ck; if (s === undefined) { try { s = !window.localStorage.getItem('td_consent'); } catch (e) { s = true; } } const keep = (x) => { try { window.localStorage.setItem('td_consent', x); } catch (e) {} this.setState({ ck: false }); }; v.ckShow = !!s; v.ckAccept = () => keep('all'); v.ckNecessary = () => keep('necessary'); return v; }
+  renderVals() { const v = this._rv0() || {}; let s = this.state.ck; if (s === undefined) { try { s = !window.localStorage.getItem('td_consent'); } catch (e) { s = true; } } const keep = (x) => { try { window.localStorage.setItem('td_consent', x); if (window.tdConsent) window.tdConsent(x); } catch (e) {} this.setState({ ck: false }); }; v.ckShow = !!s; v.ckAccept = () => keep('all'); v.ckNecessary = () => keep('necessary'); return v; }
 }
 DC.mount(Component);
 </script>
