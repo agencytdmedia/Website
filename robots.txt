@@ -3,5 +3,6 @@ Allow: /
 Disallow: /book/
 Disallow: /ro/book/
 Disallow: /old-website/
+Disallow: /academy/
 
 Sitemap: https://tdmedia.io/sitemap.xml
